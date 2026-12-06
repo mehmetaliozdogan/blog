@@ -34,10 +34,12 @@ experiences:
     end: Devam ediyor
     responsibilities:
     - Fibabanka, Burgan Bank, Aktifbank (N Kolay), MyBanka ve Odeabank uygulamalarına SDK olarak entegre edilen fon ve robo danışmanlık modüllerinin geliştirilmesi ve bakımı
-    - Robo danışmanlık platformunun Next.js ile yeni web arayüzü; SSO, yetki tabanlı erişim ve oturum güvenliği
+    - Odeabank Fonkolay fon platformunun Next.js ile yeniden yazılan web arayüzü; SSO, yetki tabanlı erişim ve oturum güvenliği
     - Infleks ürün ailesinde portföy yönetim şirketleri için müşteri ve risk portalları
     - Tek kod tabanından birden fazla kuruma hizmet veren white-label React Native mobil platform
+    - Frontend'de tasarım sistemiyle çalışma; Figma'daki DS bileşenlerini ve token'ları koda aktarma, Storybook kurulumu, çok markalı tema altyapısı
+    - Vitest, React Testing Library, MSW ve Jest ile birim ve bileşen testleri; son projelerde 250'den fazla test dosyası
     - Türkiye Ürün İhtisas Borsası için emir, nakit ve operasyon süreçlerine yönelik mobil uygulama ve e-şube
-    - Şeker Yatırım mobil uygulamasına fon alım-satım ve emir ekranları
+    - Şeker Yatırım'ın geliştirme aşamasındaki Şeker Borsa+ mobil uygulamasında fon alım-satım ve emir ekranları
     - Colendi için uçtan uca şifreli OTP onay uygulaması ve mağaza yayın süreçleri
     - Jenkins ve Azure DevOps ile deploy ve CI/CD süreçlerinin yönetimi; Flyway ile veritabanı migration'ları

@@ -30,7 +30,7 @@ projects:
   role: Kişisel proje
   timeline: "Kasım 2026 - Devam ediyor"
   url: https://ustamobd.com/
-  summary: Standart ELM327 adaptörle çalışan iOS ve Android OBD-II araç teşhis uygulaması. Arıza kodlarını sade bir dille açıklıyor; 9 sağlık testi, canlı veri ve HUD, servis hatırlatıcıları ve 10 dil desteği sunuyor. Bluetooth LE, Wi-Fi ve Android klasik Bluetooth bağlantıları için yerel Expo modülleri yazdım. Yakında App Store ve Google Play'de.
+  summary: Standart ELM327 adaptörle çalışan iOS ve Android OBD-II araç teşhis uygulaması. Arıza kodlarını sade bir dille açıklıyor; 9 sağlık testi, canlı veri ve HUD, servis hatırlatıcıları, sonuçları yapay zekâ asistanlarına sorma ve Arapça dahil 10 dil desteği sunuyor. Bluetooth LE ve Wi-Fi adaptörlerini destekliyor; Android klasik Bluetooth için Kotlin ile yerel bir Expo modülü yazdım. Abonelikler RevenueCat, çevrimdışı kayıtlar SQLite ile çalışıyor. Yakında App Store ve Google Play'de.
   tags: ["Expo", "React Native", "TypeScript"]
 
 - name: Infleks White-label Mobil Platform
@@ -38,15 +38,23 @@ projects:
   role: Software Engineer
   timeline: "Temmuz 2026 - Devam ediyor"
   url: https://infina.com.tr/
-  summary: Tek kod tabanından birden fazla portföy yönetim şirketi için markalanabilen React Native yatırım uygulaması platformu. Monorepo içinde ortak UI kütüphanesi, design token'lar ve Storybook; giriş, OTP, portföy ve bildirim akışlarını geliştiriyorum.
+  summary: Tek kod tabanından birden fazla portföy yönetim şirketi için markalanabilen React Native yatırım uygulaması platformu. Monorepo'da tasarım sistemi tarafında çalışıyorum. Storybook'u kurdum, ortak UI kütüphanesindeki bileşenleri Figma'daki DS ile hizaladım, gölge ve kenarlık token'larını entegre ettim. Markaların yazı tipini ve köşe stilini seçebildiği tema altyapısını geliştirdim. Giriş, OTP, portföy ve bildirim akışlarını da geliştiriyorum.
   tags: ["React Native", "TypeScript"]
 
-- name: Robo Danışman Web Platformu
-  logo: /images/sections/projects/infina.png
+- name: Şeker Borsa+
+  logo: /images/sections/projects/seker-yatirim.png
   role: Software Engineer
-  timeline: "Mart 2025 - Devam ediyor"
-  url: https://infina.com.tr/
-  summary: Bankalar için geliştirilen robo danışmanlık platformunun Next.js tabanlı yeni web arayüzü. SSO ve form ile giriş, yetki tabanlı ekran erişimi ve sunucu tarafında oturum kilitleme gibi güvenlik özelliklerini geliştirdim.
+  timeline: "Eylül 2026 - Devam ediyor"
+  url: https://www.sekeryatirim.com.tr/
+  summary: Şeker Yatırım'ın geliştirme aşamasındaki yeni React Native yatırım uygulaması. Fon alım-satım, emir listesi ve emir detay/iptal ekranlarını Jest testleriyle birlikte geliştirdim.
+  tags: ["React Native", "TypeScript"]
+
+- name: Odeabank Fonkolay
+  logo: /images/sections/projects/odeabank-app.png
+  role: Software Engineer
+  timeline: "Mayıs 2023 - Devam ediyor"
+  url: https://www.odeabank.com.tr/
+  summary: Odeabank şube personelinin fonları getirisine ve müşteri portföyündeki adedine göre izlediği fon platformu. React ile yazılan ilk sürümde ekranlar, Excel'e aktarma, Jest ve Selenium testleri üzerinde çalıştım. Next.js ile yeniden yazılan sürümde SSO ve form ile giriş, yetki tabanlı ekran erişimi ve boşta kalan oturumu sunucu tarafında kilitleme özelliklerini geliştiriyorum; Vitest ile 120'den fazla test dosyası yazdım.
   tags: ["Next.js", "React", "TypeScript"]
 
 - name: Infleks Varlık Yönetimi Portalları
@@ -54,7 +62,7 @@ projects:
   role: Software Engineer
   timeline: "Eylül 2024 - Devam ediyor"
   url: https://infina.com.tr/
-  summary: Portföy yönetim şirketleri için müşteri ve risk portalları. Fon riski, fon performansı, yoğunlaşma ve iç kontrol raporlama ekranlarını geliştiriyorum.
+  summary: Portföy yönetim şirketleri için Next.js tabanlı müşteri ve risk portalları. Fon riski, fon fiyat değişimi, fon performansı, ihraççı dağılımı, hisse yoğunlaşması ve iç kontrol rapor ekranlarını Recharts grafikleriyle geliştiriyorum; Vitest ile 110'dan fazla test dosyası yazdım.
   tags: ["Next.js", "React", "TypeScript"]
 
 - name: N Kolay Robo Danışman
@@ -70,7 +78,7 @@ projects:
   role: Software Engineer
   timeline: "Nisan 2024 - Devam ediyor"
   url: https://mybanka.com/pazarlar/fon-pazari
-  summary: MyBanka mobil uygulamasına, kullanıcıların fon yatırımı yapmasını sağlayan ve SDK olarak geliştirilen Fon Pazarı geliştirilip entegre edildi.
+  summary: MyBanka mobil uygulamasına, kullanıcıların fon yatırımı yapmasını sağlayan ve SDK olarak geliştirilen Fon Pazarı geliştirilip entegre edildi. SDK'yı denemek için yerel Android ve iOS test uygulamaları da hazırladım.
   tags: ["Next.js", "React", "TypeScript"]
 
 - name: Türkiye Ürün ve İhtisas Borsası
@@ -89,14 +97,6 @@ projects:
   summary: Burgan Bank'ın mobil ve web uygulamalarına SDK olarak entegre edilen yatırım modülleri. Fon Evreni ve ON robo danışmanlık tarafında çeşitli geliştirmelerde bulundum.
   tags: ["React", "TypeScript"]
 
-- name: Şeker Yatırım Mobil
-  logo: /images/sections/projects/seker-yatirim.png
-  role: Software Engineer
-  timeline: "Eylül 2026 - Ekim 2026"
-  url: https://www.sekeryatirim.com.tr/
-  summary: Şeker Yatırım mobil uygulamasına fon alım-satım, emir listesi ve emir detay/iptal ekranları geliştirildi.
-  tags: ["React Native", "TypeScript"]
-
 - name: Colendi Onay
   logo: /images/sections/projects/colendi-app.png
   role: Software Engineer
@@ -104,14 +104,6 @@ projects:
   url: https://www.colendi.com
   summary: Colendi için, ana uygulamaya girişte kullanılmak üzere uçtan uca şifrelenerek veri alışverişi yapan ve OTP doğrulama kodu üreten bir onay uygulaması geliştirildi. Uygulamanın mağaza dağıtım süreçlerinde de yer aldım.
   tags: ["React Native", "TypeScript"]
-
-- name: Odeabank Fonkolay
-  logo: /images/sections/projects/odeabank-app.png
-  role: Software Engineer
-  timeline: "Mayıs 2023 - Mayıs 2026"
-  url: https://www.odeabank.com.tr/
-  summary: Fonkolay, bankanın şube personeli için tasarlanmış; fonları getirisine ve müşteri portföyündeki adedine göre görüntüleyen, banka personeline yardımcı bir fon modülüdür.
-  tags: ["React", "JavaScript"]
 
 - name: Fibabanka Fon Market
   logo: /images/sections/projects/fibabanka.png

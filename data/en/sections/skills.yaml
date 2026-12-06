@@ -24,7 +24,7 @@ skills:
 
 - name: Next.js
   logo: /images/sections/skills/nextjs.svg
-  summary: "Next.js ile sunucu tarafında oturum yönetimi, çoklu dil desteği (next-intl) ve yetki tabanlı ekran erişimi içeren kurumsal web uygulamaları geliştiriyorum. Robo danışmanlık ve varlık yönetimi portallarında Next.js'in güncel sürümleriyle çalışıyorum."
+  summary: "Next.js ile sunucu tarafında oturum yönetimi, çoklu dil desteği (next-intl) ve yetki tabanlı ekran erişimi içeren kurumsal web uygulamaları geliştiriyorum. Odeabank Fonkolay ve Infleks varlık yönetimi portallarında Next.js'in güncel sürümleriyle, API route'larını BFF katmanı olarak kullanarak çalışıyorum."
   url: "https://nextjs.org/"
 
 - name: React Native
@@ -47,6 +47,16 @@ skills:
   summary: "Tailwind CSS ile tasarım sistemine uygun, duyarlı arayüzleri hızlıca geliştiriyorum. Next.js projelerinde styled-components ve PrimeReact ile birlikte kullanıyorum."
   url: "https://tailwindcss.com/"
 
+- name: Storybook
+  logo: /images/sections/skills/storybook.svg
+  summary: "Çok markalı white-label mobil platformun bileşen kütüphanesi için Storybook'u kurdum. Tasarım sistemi bileşenlerini farklı marka temalarıyla Storybook üzerinde geliştirip belgeliyorum."
+  url: "https://storybook.js.org/"
+
+- name: Figma
+  logo: /images/sections/skills/figma.svg
+  summary: "Figma'daki ekranları ve tasarım sistemi (DS) bileşenlerini birebir koda aktarıyorum. Figma'dan gelen renk, gölge ve kenarlık token'larını ortak UI kütüphanesine entegre ediyor; Button, Alert ve form alanları gibi bileşenleri DS'teki karşılıklarıyla hizalıyorum."
+  url: "https://www.figma.com/"
+
 - name: JavaScript
   logo: /images/sections/skills/javascript.svg
   summary: "React, React Native ve Node.js frameworklerini ES6+ standartlarıyla kullanabiliyorum; Babel ve Webpack dönüşümleri konusunda bilgiye sahibim."
@@ -62,9 +72,14 @@ skills:
   summary: "React Native Web ile web uygulamaları geliştiriyorum ve state management için Redux kullanıyorum. Webpack ile çalışma deneyimine sahibim; React Native Web web geliştirmede ilk tercihim olmasa da profesyonel bir bankacılık projesinde bu teknolojiyi başarıyla kullanıp destek verdim."
   url: "https://necolas.github.io/react-native-web/"
 
+- name: Vitest
+  logo: /images/sections/skills/vitest.svg
+  summary: "Next.js projelerinde Vitest, React Testing Library ve MSW ile bileşen, form ve sayfa testleri yazıyorum. Fonkolay ve Infleks portallarında 240'tan fazla test dosyası oluşturdum."
+  url: "https://vitest.dev/"
+
 - name: Jest
   logo: /images/sections/skills/jest.svg
-  summary: "Jest ile React ve React Native uygulamalarıma unit testler yazabiliyorum. Böylece projelerimin kalitesini ve hatasız çalışabilme oranını artırıyorum."
+  summary: "Jest ile React ve React Native uygulamalarına birim testleri yazıyorum. Şeker Borsa+ mobil uygulamasında fon emir akışlarının mantığını, kişisel uygulamam Ustam OBD'de ise ELM327 iletişimini, OBD veri çözümlemeyi, sağlık testlerini ve veritabanı göçlerini Jest testleriyle güvenceye alıyorum."
   url: "https://jestjs.io/"
 
 - name: Firebase
