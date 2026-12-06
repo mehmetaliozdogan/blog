@@ -35,14 +35,14 @@ outputs:
   - RSS
   - JSON
 
-# Enable Google Analytics
-googleAnalytics: G-STZXGV0BN2
-
 # Enable global emoji support
 enableEmoji: true
 
 # Site parameters
 params:
+  # Google Tag Manager container (loads GA4 and other tags), see layouts/partials/gtm-*.html
+  googleTagManager: GTM-NMGKG36N
+
   # Background image of the landing page
   background: /images/site/background.jpg
 
