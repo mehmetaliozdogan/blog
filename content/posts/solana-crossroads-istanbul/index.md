@@ -8,7 +8,7 @@ menu:
     identifier: solana-crossroads
     parent: blockchain-etkinlikleri
     weight: 10
-hero: images/crossroads.jpg
+hero: hero.svg
 ---
 
 Solana Crossroads İstanbul 2023 konferansına katıldım. Bu yazı, etkinlikten notlarımın kısa bir özeti.

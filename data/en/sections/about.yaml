@@ -18,7 +18,7 @@ company:
 resume: "files/resume.pdf"
 
 # a summary about you
-summary: "İnfina Yazılım'da yazılım mühendisiyim. 2023'ten bu yana bankalar, portföy yönetim şirketleri ve borsalar için React, Next.js ve React Native ile web ve mobil yatırım uygulamaları geliştiriyorum. Bankaların uygulamalarına SDK olarak entegre edilen fon ve robo danışmanlık modüllerinden, tek kod tabanıyla birden fazla kuruma hizmet veren white-label mobil platformlara kadar uçtan uca çalışıyorum. Frontend'de tasarım sistemleriyle (Figma, Storybook) çalışıyor, kodumu Vitest ve Jest testleriyle güvenceye alıyorum. Boş zamanlarımda kendi mobil uygulamalarımı Expo ile geliştiriyorum."
+summary: "İnfina Yazılım'da yazılım mühendisiyim. 2023'ten bu yana bankalar, portföy yönetim şirketleri ve borsalar için React, Next.js ve React Native ile web ve mobil yatırım uygulamaları geliştiriyorum. Bankaların uygulamalarına SDK olarak entegre edilen fon ve robo danışmanlık modüllerinden, tek kod tabanıyla birden fazla kuruma hizmet veren white-label mobil platformlara kadar uçtan uca çalışıyorum. Frontend'de tasarım sistemleriyle (Figma, Storybook) çalışıyor, kodumu Vitest ve Jest testleriyle güvenceye alıyorum. Boş zamanlarımda kendi mobil uygulamalarımı Expo ile geliştiriyorum; son uygulamam [Ustam OBD](https://ustamobd.com/), standart ELM327 adaptörle çalışan bir OBD-II araç teşhis uygulaması."
 # your social links
 # give as many as you want. use font-awesome for the icons.
 socialLinks:

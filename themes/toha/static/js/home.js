@@ -80,6 +80,14 @@ var projectCards;
     var projectCardHolder = document.getElementById("project-card-holder");
     if (projectCardHolder != null && projectCardHolder.children.length != 0) {
       projectCards = $(".filtr-projects").filterizr({ layout: 'sameWidth' });
+
+      // Filterizr measures the cards before the web font and logos have loaded, so cards grow
+      // afterwards and overlap. It re-renders on resize (keeping the active filter): trigger that.
+      var relayoutProjects = function () { window.dispatchEvent(new Event("resize")); };
+      $(window).on("load", relayoutProjects);
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(relayoutProjects);
+      }
     }
 
     function showGithubStars() {

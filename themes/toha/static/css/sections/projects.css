@@ -37,6 +37,8 @@
 
 .project-tags-holder {
   width: 70%;
+  /* the card body is justified; wrapped tag rows were stretched with wide gaps */
+  text-align: left;
 }
 
 .project-btn-holder {
