@@ -7,41 +7,53 @@
        - theme-color (Chrome on Android, Safari up to iOS 18): dark while the navbar is
          see-through over the photo, light once it turns solid (after scrolling or with the
          menu open).
-       - Safari on iOS 26 ignores theme-color. It paints the status bar area with the
-         background colour of an opaque fixed element at the top of the screen (the solid
-         navbar), and otherwise, like the area under its bottom toolbar, with the body's
-         background colour. So while the photo reaches the bottom of the screen the home page
-         sets class "on-hero" on <html>, which gives the body the dark colour. Every section
-         has a background of its own, so the body colour shows only in those bars and in the
-         overscroll area above the photo. */ -}}
+       - Safari on iOS 26 ignores theme-color. It paints the status bar area with the colour
+         of the fixed navbar while that is solid, and otherwise, like the area under its bottom
+         toolbar, with the body's background colour. While the navbar is see-through over the
+         photo (the theme's first 40px of scrolling) the home page sets class "on-hero" on
+         <html>, which gives the body the dark colour. Every section has a background of its
+         own, so the body colour shows only in those bars and in the overscroll area above the
+         photo.
+       - After the user has scrolled, Safari keeps the solid navbar's light colour for the
+         status bar even once the navbar is see-through again (tested in the iOS 26.0, 26.3 and
+         26.5 simulators with real touch scrolling; scrolling from a script does not show it).
+         It drops that colour only after the navbar has been invisible for a couple of frames.
+         So on iOS the navbar is hidden for two frames whenever it turns see-through, the
+         moment its background disappears and its colours change anyway, and it turns
+         see-through at once instead of fading, so that it is not caught half solid. */ -}}
 {{- $light := "#f8fafc" -}}{{/* navbar background: the theme's bg-primary */}}
 {{- $dark := "#062023" -}}{{/* top edge of the background photo as shown on a phone */}}
 <meta name="color-scheme" content="light" />
 <meta name="theme-color" content="{{ cond .IsHome $dark $light }}" />
 {{- if .IsHome }}
-<style>html.on-hero body { background-color: {{ $dark | safeCSS }}; }</style>
+<style>
+  html.on-hero body { background-color: {{ $dark | safeCSS }}; }
+  @supports (-webkit-touch-callout: none) {
+    #top-navbar.transparent-navbar { transition: none; }
+  }
+</style>
 <script>
   // The page opens at the photo unless the address points at a section further down.
   if (!location.hash) document.documentElement.classList.add('on-hero')
   document.addEventListener('DOMContentLoaded', function () {
     var nav = document.getElementById('top-navbar')
-    var home = document.getElementById('home')
     var meta = document.querySelector('meta[name="theme-color"]')
-    if (!nav || !home || !meta) return
-    var updateThemeColor = function () {
-      var see_through = nav.classList.contains('transparent-navbar') &&
-        !nav.querySelector('.navbar-collapse.show, .navbar-collapse.collapsing')
+    if (!nav || !meta) return
+    var ios = window.CSS && CSS.supports('-webkit-touch-callout', 'none')
+    var was_see_through = null
+    var update = function () {
+      var at_top = nav.classList.contains('transparent-navbar')
+      var see_through = at_top && !nav.querySelector('.navbar-collapse.show, .navbar-collapse.collapsing')
       meta.setAttribute('content', see_through ? '{{ $dark }}' : '{{ $light }}')
+      document.documentElement.classList.toggle('on-hero', at_top)
+      if (ios && see_through && was_see_through === false) {
+        nav.style.visibility = 'hidden'
+        requestAnimationFrame(function () { requestAnimationFrame(function () { nav.style.visibility = '' }) })
+      }
+      was_see_through = see_through
     }
-    var updateOnHero = function () {
-      var on_hero = home.getBoundingClientRect().bottom >= window.innerHeight - 1
-      document.documentElement.classList.toggle('on-hero', on_hero)
-    }
-    new MutationObserver(updateThemeColor).observe(nav, { attributes: true, attributeFilter: ['class'], subtree: true })
-    window.addEventListener('scroll', updateOnHero, { passive: true })
-    window.addEventListener('resize', updateOnHero)
-    updateThemeColor()
-    updateOnHero()
+    new MutationObserver(update).observe(nav, { attributes: true, attributeFilter: ['class'], subtree: true })
+    update()
   })
 </script>
 {{- end }}
