@@ -89,6 +89,27 @@ params:
       enable: true
     # Analytics: Google Tag Manager is added by layouts/partials/analytics.html (the theme
     # itself has no GTM option), so the theme's own analytics stays off.
+    analytics:
+      enable: false
+
+    # Features the site does not use. They must be switched off explicitly: the theme leaves
+    # a feature's JavaScript out of the bundle only when it is set to `enable: false` here;
+    # an unlisted feature is bundled (Mermaid, KaTeX, ... made the script 9 MB).
+    flowchart:      # Mermaid diagrams
+      enable: false
+    math:           # KaTeX formulas
+      enable: false
+    syntaxHighlight: # highlight.js (Hugo still highlights code blocks itself)
+      enable: false
+    videoPlayer:    # Plyr
+      enable: false
+    embedpdf:
+      enable: false
+    # light/dark switch (the site uses the light theme only)
+    theme:
+      enable: false
+    darkMode:
+      enable: false
 
   # Provide footer configuration.
   footer:
