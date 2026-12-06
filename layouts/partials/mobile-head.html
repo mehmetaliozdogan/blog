@@ -1,28 +1,47 @@
 {{- /* Phone browser chrome: status/address bar colour and the home-screen icon.
        Included from analytics.html, the site's only hook inside <head>.
 
-       theme-color: on the home page the bar starts in the dark colour of the top edge of the
-       background photo, under the see-through navbar, and turns to the navbar's light colour
-       once the navbar turns solid (after scrolling or with the menu open). Other pages always
-       have the solid light navbar. Chrome on Android and Safari up to iOS 18 use it; Safari on
-       iOS 26 picks the colour from the page itself. */ -}}
+       On the home page the bars start in the dark colour of the background photo and turn to
+       the navbar's light colour once the photo is scrolled away. Other pages are light.
+
+       - theme-color (Chrome on Android, Safari up to iOS 18): dark while the navbar is
+         see-through over the photo, light once it turns solid (after scrolling or with the
+         menu open).
+       - Safari on iOS 26 ignores theme-color. It paints the status bar area with the
+         background colour of an opaque fixed element at the top of the screen (the solid
+         navbar), and otherwise, like the area under its bottom toolbar, with the body's
+         background colour. So while the photo reaches the bottom of the screen the home page
+         sets class "on-hero" on <html>, which gives the body the dark colour. Every section
+         has a background of its own, so the body colour shows only in those bars and in the
+         overscroll area above the photo. */ -}}
 {{- $light := "#f8fafc" -}}{{/* navbar background: the theme's bg-primary */}}
-{{- $dark := "#0a2426" -}}{{/* top edge of images/site/background.jpg */}}
+{{- $dark := "#062023" -}}{{/* top edge of the background photo as shown on a phone */}}
 <meta name="color-scheme" content="light" />
 <meta name="theme-color" content="{{ cond .IsHome $dark $light }}" />
 {{- if .IsHome }}
+<style>html.on-hero body { background-color: {{ $dark | safeCSS }}; }</style>
 <script>
+  // The page opens at the photo unless the address points at a section further down.
+  if (!location.hash) document.documentElement.classList.add('on-hero')
   document.addEventListener('DOMContentLoaded', function () {
     var nav = document.getElementById('top-navbar')
+    var home = document.getElementById('home')
     var meta = document.querySelector('meta[name="theme-color"]')
-    if (!nav || !meta) return
-    var update = function () {
+    if (!nav || !home || !meta) return
+    var updateThemeColor = function () {
       var see_through = nav.classList.contains('transparent-navbar') &&
         !nav.querySelector('.navbar-collapse.show, .navbar-collapse.collapsing')
       meta.setAttribute('content', see_through ? '{{ $dark }}' : '{{ $light }}')
     }
-    new MutationObserver(update).observe(nav, { attributes: true, attributeFilter: ['class'], subtree: true })
-    update()
+    var updateOnHero = function () {
+      var on_hero = home.getBoundingClientRect().bottom >= window.innerHeight - 1
+      document.documentElement.classList.toggle('on-hero', on_hero)
+    }
+    new MutationObserver(updateThemeColor).observe(nav, { attributes: true, attributeFilter: ['class'], subtree: true })
+    window.addEventListener('scroll', updateOnHero, { passive: true })
+    window.addEventListener('resize', updateOnHero)
+    updateThemeColor()
+    updateOnHero()
   })
 </script>
 {{- end }}

@@ -25,10 +25,47 @@
 }
 .projects-section .card {
   .card-header {
-    padding: 0.875rem 1rem 0;
+    padding: 0.875rem 1rem 0.625rem;
+
+    // Role and dates ("Kişisel proje ... Kasım 2026 - Devam ediyor"): the theme floats the two
+    // halves, so the header did not contain them: its divider ran straight under the title and
+    // the role/date line sat right on it. As a flex row they stay inside the header, above the divider,
+    // and wrap onto two lines when they do not fit side by side.
+    .sub-title {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      column-gap: 0.75rem;
+      margin-top: 0.375rem;
+    }
   }
   .card-body {
-    padding: 0.5rem 1rem 1rem !important;
+    padding: 0.75rem 1rem 1rem !important;
+  }
+}
+
+// The filter buttons sat 8px under the "Projeler" heading, closer than the content of any
+// other section sits to its heading.
+.projects-section .btn-group[id^='project-filter-buttons'] {
+  margin-top: 0.75rem;
+}
+
+// Each project card is a card inside a card (layouts/partials/cards/project.html), which drew
+// a doubled border; the outer card alone keeps the border and the hover shadow.
+.projects-section .filtr-item > .card > .card {
+  border: 0;
+}
+
+// Technology tags: even gaps between tags and between wrapped rows (the theme only puts a few
+// pixels beside each tag, and above it on phones).
+.projects-section .project-tags-holder {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.375rem;
+
+  .badge {
+    margin: 0;
   }
 }
 
