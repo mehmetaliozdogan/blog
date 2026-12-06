@@ -7,6 +7,9 @@ disclaimer: "This theme is under MIT license. So, you can use it for non-commerc
 You can modify or distribute the theme without requiring any permission from the theme author.
 However, the theme author does not provide any warranty or takes any liability for any issue with the theme."
 
+# Browser-tab title of the home page. The navbar brand keeps config.yaml's short `title`.
+homeTitle: "Mehmet Ali Özdoğan | Yazılım Mühendisi"
+
 # Meta description for your site.  This will help the search engines to find your site.
 description: "Yazılım mühendisi Mehmet Ali Özdoğan: React, Next.js ve React Native ile bankalar ve portföy yönetim şirketleri için web ve mobil yatırım uygulamaları geliştiriyorum."
 
@@ -18,7 +21,7 @@ description: "Yazılım mühendisi Mehmet Ali Özdoğan: React, Next.js ve React
 
 # Specify OpenGraph Headers
 openGraph:
-  title: Mehmet Ali Özdoğan
+  title: "Mehmet Ali Özdoğan | Yazılım Mühendisi"
   type: website
   description: "Yazılım mühendisi Mehmet Ali Özdoğan: React, Next.js ve React Native ile bankalar ve portföy yönetim şirketleri için web ve mobil yatırım uygulamaları geliştiriyorum."
   # 1200x630 social preview card; must live in static/ to be served at this path

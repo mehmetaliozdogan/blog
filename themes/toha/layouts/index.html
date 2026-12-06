@@ -2,7 +2,7 @@
 <html lang="{{ site.Language.Locale | default "en" }}">
   <head>
     {{- partial "gtm-head.html" . }}
-    <title>{{- .Site.Title -}}</title>
+    <title>{{- (index hugo.Data site.Language.Lang).site.homeTitle | default .Site.Title -}}</title>
     {{ $siteDescription := .Site.Params.description }}
     {{ if (index hugo.Data .Site.Language.Lang).site }}
       {{ $siteConfig := (index hugo.Data .Site.Language.Lang).site }}
