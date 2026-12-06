@@ -1,4 +1,7 @@
-{{- /* Site override of toha v4.17.0 layouts/partials/analytics.html.
-       The site uses Google Tag Manager (params.googleTagManager in config.yaml), which loads
-       GA4 and any other tags; the theme supports GA4 directly but not GTM. */ -}}
+{{- /* Site override of toha v4.17.0 layouts/partials/analytics.html, the theme's last partial
+       inside <head> on every page.
+       - The site uses Google Tag Manager (params.googleTagManager in config.yaml), which loads
+         GA4 and any other tags; the theme supports GA4 directly but not GTM.
+       - Phone browser colours and the home-screen icon (mobile-head.html). */ -}}
 {{- partial "gtm-head.html" . -}}
+{{- partial "mobile-head.html" . -}}

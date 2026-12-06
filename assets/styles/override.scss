@@ -10,3 +10,55 @@
 .projects-section .card .card-img-xs {
   border-radius: 22%;
 }
+
+// ---- Spacing ------------------------------------------------------------------------------
+
+// Skill and project cards: even 1rem inner spacing (the theme uses 0.7rem, and 0.25rem above
+// and below the text through utility classes, hence !important).
+.skills-section .card {
+  .card-head {
+    padding: 0.875rem 1rem 0;
+  }
+  .card-body {
+    padding: 0.5rem 1rem 1rem !important;
+  }
+}
+.projects-section .card {
+  .card-header {
+    padding: 0.875rem 1rem 0;
+  }
+  .card-body {
+    padding: 0.5rem 1rem 1rem !important;
+  }
+}
+
+// Justified text opens wide gaps between words in narrow columns: the experience timeline
+// always, the About text on phones.
+.experiences-section .timeline.text-justify {
+  text-align: left;
+}
+@include media('<medium') {
+  .about-section p.text-justify {
+    text-align: left;
+  }
+}
+
+// Room under the copyright line at the bottom of the page.
+footer#footer {
+  padding-bottom: 1.5rem !important;
+}
+
+// ---- Mobile navbar -----------------------------------------------------------------------
+
+// An open menu at the top of the home page gets the same solid bar as after scrolling,
+// instead of a white list floating over the photo under a see-through bar.
+#top-navbar.transparent-navbar:has(.navbar-collapse.show, .navbar-collapse.collapsing) {
+  background-color: get-light-color('bg-primary') !important;
+  box-shadow: $box-shadow;
+  .navbar-brand {
+    color: get-light-color('heading-color');
+  }
+  .feather-menu {
+    stroke: get-light-color('heading-color');
+  }
+}

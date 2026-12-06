@@ -1,0 +1,37 @@
+{{- /* Phone browser chrome: status/address bar colour and the home-screen icon.
+       Included from analytics.html, the site's only hook inside <head>.
+
+       theme-color: on the home page the bar starts in the dark colour of the top edge of the
+       background photo, under the see-through navbar, and turns to the navbar's light colour
+       once the navbar turns solid (after scrolling or with the menu open). Other pages always
+       have the solid light navbar. Chrome on Android and Safari up to iOS 18 use it; Safari on
+       iOS 26 picks the colour from the page itself. */ -}}
+{{- $light := "#f8fafc" -}}{{/* navbar background: the theme's bg-primary */}}
+{{- $dark := "#0a2426" -}}{{/* top edge of images/site/background.jpg */}}
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="{{ cond .IsHome $dark $light }}" />
+{{- if .IsHome }}
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var nav = document.getElementById('top-navbar')
+    var meta = document.querySelector('meta[name="theme-color"]')
+    if (!nav || !meta) return
+    var update = function () {
+      var see_through = nav.classList.contains('transparent-navbar') &&
+        !nav.querySelector('.navbar-collapse.show, .navbar-collapse.collapsing')
+      meta.setAttribute('content', see_through ? '{{ $dark }}' : '{{ $light }}')
+    }
+    new MutationObserver(update).observe(nav, { attributes: true, attributeFilter: ['class'], subtree: true })
+    update()
+  })
+</script>
+{{- end }}
+
+{{- /* Home-screen icon (iOS "Add to Home Screen"): the avatar on the light circle colour of
+       the home page, without transparency, which iOS would turn black. */ -}}
+{{- with site.Params.logo.favicon }}{{ with resources.Get . }}
+  {{- $icon := .Resize "140x140 jpg #e2e8f0 q90" -}}
+  {{- $icon = ($icon.Filter (images.Padding 20 "#e2e8f0")).Process "png" -}}
+<link rel="apple-touch-icon" sizes="180x180" href="{{ $icon.RelPermalink }}" />
+{{- end }}{{ end }}
+<meta name="apple-mobile-web-app-title" content="{{ (index hugo.Data site.Language.Lang).site.navBarTitle | default site.Title }}" />
