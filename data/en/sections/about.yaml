@@ -18,7 +18,7 @@ company:
 resume: "files/resume.pdf"
 
 # a summary about you
-summary: "İnfina Yazılım şirketinde yazılım mühendisi olarak çalışıyorum. Bankacılık, borsa web ve mobil uygulamalarına ekranlar geliştiriyoruz. Takım çalışmasını seven, liderlik konusunda sorumluluk alabilen birisiyim. Gelişime açık, dinamik ve her zaman ideallerine ulaşmak için çabalayan bir Yazılım Mühendisiyim."
+summary: "İnfina Yazılım'da yazılım mühendisiyim. 2023'ten bu yana bankalar, portföy yönetim şirketleri ve borsalar için React, Next.js ve React Native ile web ve mobil yatırım uygulamaları geliştiriyorum. Bankaların uygulamalarına SDK olarak entegre edilen fon ve robo danışmanlık modüllerinden, tek kod tabanıyla birden fazla kuruma hizmet veren white-label mobil platformlara kadar uçtan uca çalışıyorum. Boş zamanlarımda kendi mobil uygulamalarımı Expo ile geliştiriyorum."
 # your social links
 # give as many as you want. use font-awesome for the icons.
 socialLinks:
@@ -37,15 +37,6 @@ socialLinks:
 - name: LinkedIn
   icon: "fab fa-linkedin"
   url: "https://www.linkedin.com/in/mehmet-ali-ozdogan/"
-
-# Font Awesome 5.11 (used by the theme) has no X logo, so the Twitter bird stays
-- name: X (Twitter)
-  icon: "fab fa-twitter"
-  url: "https://x.com/mr_ozdgnx"
-
-- name: Instagram
-  icon: "fab fa-instagram"
-  url: "https://www.instagram.com/mr.ozdgnx/"
 
 # Show your badges
 # You can show your verifiable certificates from https://www.credly.com.

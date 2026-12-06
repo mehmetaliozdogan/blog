@@ -13,72 +13,119 @@ section:
 buttons:
 - name: Tümü
   filter: "all"
+- name: Next.js
+  filter: "Next.js"
 - name: React
   filter: "React"
 - name: React Native
   filter: "React Native"
-- name: TypeScript
-  filter: "TypeScript"
+- name: Expo
+  filter: "Expo"
 
 # your projects
+# Logos: official App Store icons of the client apps, site icons for İnfina/TÜRİB, own app icons for personal projects.
+# Dates follow my first/last commits in each repo.
 projects:
 
-- name: Fibabanka Fon Market
-  logo: /images/sections/projects/fiba.png
-  role: Software Engineer
-  timeline: "Haziran 2023 - Devam ediyor"
-  repo: https://www.fibabanka.com.tr/yatirim/yatirim-fonlari
-  summary: Fibabanka Fon Market SDK'sına öneri alma, geçmiş öneri hesaplama ve dağılımları görüntüleme ekranları entegre edildi.
-  tags: ["React Native", "React Native Web", "JavaScript"]
+- name: Ustam OBD
+  logo: /images/sections/projects/ustam-obd.png
+  role: Kişisel proje
+  timeline: "Kasım 2026 - Devam ediyor"
+  url: https://ustamobd.com/
+  summary: Standart ELM327 adaptörle çalışan iOS ve Android OBD-II araç teşhis uygulaması. Arıza kodlarını sade bir dille açıklıyor; 9 sağlık testi, canlı veri ve HUD, servis hatırlatıcıları ve 10 dil desteği sunuyor. Bluetooth LE, Wi-Fi ve Android klasik Bluetooth bağlantıları için yerel Expo modülleri yazdım. Yakında App Store ve Google Play'de.
+  tags: ["Expo", "React Native", "TypeScript"]
 
-- name: Burganbank Fon Evreni
-  logo: /images/sections/projects/burgan.png
-  role: Software Engineer
-  timeline: "Eylül 2023 - Devam ediyor"
-  repo: https://www.burgan.com.tr/birikim-yonetimi/yatirim-hizmetleri/yatirim-fonlari/burgan-fon-evreni
-  summary: Burganbank fon evreni, mobil ve web tarafında SDK olarak geliştirilen bir yatırım uygulamasıdır, burada çeşitli geliştirmelerde bulunuldu.
-  tags: ["React", "JavaScript"]
+- name: Okuli
+  logo: /images/sections/projects/okuli.png
+  role: Kişisel proje
+  timeline: "Kasım 2026 - Devam ediyor"
+  summary: 5–7 yaş çocuklar için okumaya hazırlık uygulaması. Uygulamanın karakteri tilki Piko, çocuk sesli okurken dinleyip yardım ediyor; konuşma tanıma cihaz üzerinde, çevrimdışı çalışıyor.
+  tags: ["Expo", "React Native", "TypeScript"]
 
-- name: Odeabank Fonkolay
-  logo: /images/sections/projects/odeabank.png
+- name: Infleks White-label Mobil Platform
+  logo: /images/sections/projects/infina.png
   role: Software Engineer
-  timeline: "Mayıs 2022 - Devam ediyor"
-  repo: https://www.odeabank.com.tr/ 
-  summary: Fonkolay, bankanın şube personeli için tasarlanmış, fonları getirisine ve müşteri portföyündeki adedine göre görüntüleyen, banka personeline yardımcı bir fon modülüdür.
-  tags: ["React", "JavaScript"]
-
-- name: Colendi Onay
-  logo: /images/sections/projects/colendi.png
-  role: Software Engineer
-  timeline: "Ağustos 2023 - Devam ediyor"
-  repo: https://www.colendi.com 
-  summary: Colendi kurumu için, ana uygulamaya girişte kullanmak üzere uçtan uca şifrelenerek veri alışverişi gerçekleştiren ve OTP doğrulama kodu üreten bir onay uygulaması geliştirildi. Bu uygulamanın market dağıtım süreçlerinde bulunuldu.
+  timeline: "Temmuz 2026 - Devam ediyor"
+  url: https://infina.com.tr/
+  summary: Tek kod tabanından birden fazla portföy yönetim şirketi için markalanabilen React Native yatırım uygulaması platformu. Monorepo içinde ortak UI kütüphanesi, design token'lar ve Storybook; giriş, OTP, portföy ve bildirim akışlarını geliştiriyorum.
   tags: ["React Native", "TypeScript"]
 
-- name: N Kolay Robo Danışman
-  logo: /images/sections/projects/aktif.png
+- name: Robo Danışman Web Platformu
+  logo: /images/sections/projects/infina.png
+  role: Software Engineer
+  timeline: "Mart 2025 - Devam ediyor"
+  url: https://infina.com.tr/
+  summary: Bankalar için geliştirilen robo danışmanlık platformunun Next.js tabanlı yeni web arayüzü. SSO ve form ile giriş, yetki tabanlı ekran erişimi ve sunucu tarafında oturum kilitleme gibi güvenlik özelliklerini geliştirdim.
+  tags: ["Next.js", "React", "TypeScript"]
+
+- name: Infleks Varlık Yönetimi Portalları
+  logo: /images/sections/projects/infina.png
   role: Software Engineer
   timeline: "Eylül 2024 - Devam ediyor"
-  repo: https://www.nkolay.com/yatirim/n-kolay-robo-danisman-yatirim
-  summary: Aktifbank N Kolay mobil uygulamasına kullanıcının risk profiline göre yatırım yapmasını sağlayan robo danışman SDK'sı mobil uygulamalarına geliştirip entegre edildi.
-  tags: ["React", "TypeScript"]
-  
+  url: https://infina.com.tr/
+  summary: Portföy yönetim şirketleri için müşteri ve risk portalları. Fon riski, fon performansı, yoğunlaşma ve iç kontrol raporlama ekranlarını geliştiriyorum.
+  tags: ["Next.js", "React", "TypeScript"]
+
+- name: N Kolay Robo Danışman
+  logo: /images/sections/projects/nkolay.png
+  role: Software Engineer
+  timeline: "Ağustos 2024 - Devam ediyor"
+  url: https://www.nkolay.com/yatirim/n-kolay-robo-danisman-yatirim
+  summary: Aktifbank N Kolay mobil uygulamasına, kullanıcının risk profiline göre yatırım yapmasını sağlayan robo danışman modülü geliştirilip entegre edildi.
+  tags: ["Next.js", "React", "TypeScript"]
+
 - name: MyBanka Fon Pazarı
-  logo: /images/sections/projects/misyon.png
+  logo: /images/sections/projects/misyon-bank.png
   role: Software Engineer
   timeline: "Nisan 2024 - Devam ediyor"
-  repo: https://mybanka.com/pazarlar/fon-pazari
-  summary: MyBanka mobil uygulamasına, kullanıcıların fon yatırımı yapmasını sağlayan, SDK olarak geliştirilen Fon Pazarı geliştirilip entegre edildi.
-  tags: ["React", "TypeScript"]
+  url: https://mybanka.com/pazarlar/fon-pazari
+  summary: MyBanka mobil uygulamasına, kullanıcıların fon yatırımı yapmasını sağlayan ve SDK olarak geliştirilen Fon Pazarı geliştirilip entegre edildi.
+  tags: ["Next.js", "React", "TypeScript"]
 
 - name: Türkiye Ürün ve İhtisas Borsası
-  logo: /images/sections/projects/turib_logo.png
+  logo: /images/sections/projects/turib.png
   role: Software Engineer
-  timeline: "Nisan 2024 - Devam ediyor"
-  repo: https://www.turib.com.tr/
-  summary: Ürün piyasası aracı kurumları için emir gönderimi, emir takibi, nakit çekimi ve operasyonel işlemler için, kurum bazlı mobil uygulama ve e-şube profillenmiş şekilde geliştirildi.
-  tags: ["React Native", "React", "TypeScript"]
+  timeline: "Aralık 2023 - Devam ediyor"
+  url: https://www.turib.com.tr/
+  summary: Ürün piyasası aracı kurumları için emir gönderimi, emir takibi, nakit çekimi ve operasyonel işlemlere yönelik, kurum bazlı profillenen mobil uygulama ve e-şube geliştirildi.
+  tags: ["Next.js", "React Native", "React", "TypeScript"]
 
+- name: Burgan Bank Fon Evreni ve ON Robo
+  logo: /images/sections/projects/burgan-bank.png
+  role: Software Engineer
+  timeline: "Temmuz 2023 - Devam ediyor"
+  url: https://www.burgan.com.tr/birikim-yonetimi/yatirim-hizmetleri/yatirim-fonlari/burgan-fon-evreni
+  summary: Burgan Bank'ın mobil ve web uygulamalarına SDK olarak entegre edilen yatırım modülleri. Fon Evreni ve ON robo danışmanlık tarafında çeşitli geliştirmelerde bulundum.
+  tags: ["React", "TypeScript"]
 
+- name: Şeker Yatırım Mobil
+  logo: /images/sections/projects/seker-yatirim.png
+  role: Software Engineer
+  timeline: "Eylül 2026 - Ekim 2026"
+  url: https://www.sekeryatirim.com.tr/
+  summary: Şeker Yatırım mobil uygulamasına fon alım-satım, emir listesi ve emir detay/iptal ekranları geliştirildi.
+  tags: ["React Native", "TypeScript"]
 
+- name: Colendi Onay
+  logo: /images/sections/projects/colendi-app.png
+  role: Software Engineer
+  timeline: "Ağustos 2023 - Devam ediyor"
+  url: https://www.colendi.com
+  summary: Colendi için, ana uygulamaya girişte kullanılmak üzere uçtan uca şifrelenerek veri alışverişi yapan ve OTP doğrulama kodu üreten bir onay uygulaması geliştirildi. Uygulamanın mağaza dağıtım süreçlerinde de yer aldım.
+  tags: ["React Native", "TypeScript"]
 
+- name: Odeabank Fonkolay
+  logo: /images/sections/projects/odeabank-app.png
+  role: Software Engineer
+  timeline: "Mayıs 2023 - Mayıs 2026"
+  url: https://www.odeabank.com.tr/
+  summary: Fonkolay, bankanın şube personeli için tasarlanmış; fonları getirisine ve müşteri portföyündeki adedine göre görüntüleyen, banka personeline yardımcı bir fon modülüdür.
+  tags: ["React", "JavaScript"]
+
+- name: Fibabanka Fon Market
+  logo: /images/sections/projects/fibabanka.png
+  role: Software Engineer
+  timeline: "Haziran 2023 - Ocak 2025"
+  url: https://www.fibabanka.com.tr/yatirim/yatirim-fonlari
+  summary: Fibabanka Fon Market SDK'sına öneri alma, geçmiş öneri hesaplama ve dağılımları görüntüleme ekranları entegre edildi.
+  tags: ["React Native", "React Native Web", "JavaScript"]

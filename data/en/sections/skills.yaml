@@ -10,98 +10,119 @@ section:
 
 # Your Skills.
 # Give a summary of you each skill in the summary section.
+# Logos are SVGs from devicon (https://devicon.dev, MIT); order = what employers should see first.
 skills:
-- name: Git
-  logo: /images/sections/skills/git.png
-  summary: "Git tabanlı geliştirme konusunda deneyimliyim. Çoğunlukla Github kullanıyorum. Ayrıca Gitea ile çalışma deneyimine sahibim."
-  url: "https://git-scm.com/"
-
-- name: Postman
-  logo: /images/sections/skills/postman-icon.png
-  summary: "Postman ile JSON olarak Api tasarlama, oluşturma ve test etme işlemlerini yapıyorum."
-  url: "https://www.postman.com/"
-
-- name: Swagger
-  logo: /images/sections/skills/Swagger.png
-  summary: "REST API belgelendirmesinde Swagger'ın sağladığı kolaylık ve esnekliği sayesinde etkin ve anlaşılır API dokümantasyonlarını kullanabiliyorum."
-  url: "https://swagger.io/"
-
-- name: React
-  logo: /images/sections/skills/React-Native.png
-  summary: "React ile pixel perfect frontend uygulamalar geliştiriyorum ve state management için Redux Toolkit kullanıyorum. React projelerinde sürüm geçişlerini sorunsuz bir şekilde yöneterek kod tabanını güncel tutuyorum. Ayrıca, TypeScript ile tip güvenliğini sağlayarak daha ölçeklenebilir ve sürdürülebilir projeler geliştiriyorum."
-  url: "https://reactjs.org/"
-
-- name: React Native
-  logo: /images/sections/skills/React-Native.png
-  summary: "React Native ile mobil uygulamalar geliştiriyorum ve state management için Redux Toolkit kullanıyorum. React Native projelerinde sürüm geçişlerini başarılı bir şekilde yönetiyor ve ihtiyaçlara uygun SDK çıktıları üretebiliyorum. Gradle ve Pod ile çalışma deneyimine sahip olarak, uygulamaların yapılandırma ve bağımlılık yönetimini etkin bir şekilde gerçekleştiriyorum. Ayrıca, hem iOS hem de Android marketlerine uygulama yayınlama süreçlerinde tecrübeliyim."
-  url: "https://reactnative.dev/"
-
-- name: React Native Web
-  logo: /images/sections/skills/React-Native.png
-  summary: "React Native Web ile web uygulamaları geliştiriyorum ve state management için Redux Toolkit kullanıyorum. Webpack ile çalışma deneyimine sahibim ve web geliştirmede her ne kadar React Native Web ilk tercihim olmasa da, profesyonel bir bankacılık projesinde bu teknolojiyi başarıyla kullanıp destek verdim. Böylelikle, React Native Web'in avantajlarını projeye entegre ederek uyumlu ve performanslı çözümler üretebilme konusunda deneyim kazandım."
-  url: "https://reactnative.dev/"
-
-- name: Ionic
-  logo: /images/sections/skills/ionic.png
-  summary: "Ionic teknolojisinde React üzerinden ilerleyerek, mobil projenin ihtiyacına göre native SDK çıktısı üretebiliyorum. Bunun yanı sıra, tek bir kod tabanıyla hem iOS hem de Android platformlarında uyumlu çözümler sunabiliyorum."
-  url: "https://ionicframework.com/"
-
-- name: Electron
-  logo: /images/sections/skills/elektron.png
-  summary: "Electron kullanarak, masaüstü uygulamalar yazabiliyorum ve çapraz platform desteği sunan uygulamalar geliştirebiliyorum. Ayrıca, Electron'un geniş API desteği sayesinde native özelliklere erişim sağlayarak kullanıcı dostu ve performanslı çözümler üretebiliyorum."
-  url: "https://www.electronjs.org/"
-
-- name: Next.js
-  logo: /images/sections/skills/nextjs-icon.png
-  summary: "React'ın sunduğu tüm avantajları Next.js ile sunucu tarafına taşıyarak daha kararlı ve etkin uygulamalar geliştirmekteyim. Ayrıca, ölçeklenebilir ve modern web projelerinde performansı artırmak için Next.js'in tam potansiyelini kullanıyorum."
-  url: "https://nextjs.org/"
-
-- name: JavaScript
-  logo: /images/sections/skills/javascript.png
-  summary: "React, React Native ve Node.js frameworklerini es6-es7 standartları ile kullanabiliyorum, babel, webpack dönüşümleri konusunda bilgiye sahibim."
-  url: "https://www.javascript.com/"
-
 - name: TypeScript
-  logo: /images/sections/skills/typeScript.png
-  summary: "Tercihen TypeScript ile geliştiriyorum. Özellikle type safety gerektiren finans uygulamalarında faydasını gördüm. Bu sayede hem hata oranını düşürüyor hem de kodların okunabilirliğini arttırıyorum."
+  logo: /images/sections/skills/typescript.svg
+  summary: "Tercihen TypeScript ile geliştiriyorum. Özellikle tip güvenliği gerektiren finans uygulamalarında faydasını gördüm. Bu sayede hem hata oranını düşürüyor hem de kodların okunabilirliğini artırıyorum."
   url: "https://www.typescriptlang.org/"
 
+- name: React
+  logo: /images/sections/skills/react.svg
+  summary: "React ile piksel hassasiyetinde arayüzler geliştiriyorum. Bankaların web ve mobil uygulamalarına SDK olarak entegre edilen yatırım modülleri yazıyor, React 19'a kadar sürüm geçişlerini yöneterek kod tabanını güncel tutuyorum. Formlarda react-hook-form ile zod/yup, testlerde React Testing Library kullanıyorum."
+  url: "https://react.dev/"
+
+- name: Next.js
+  logo: /images/sections/skills/nextjs.svg
+  summary: "Next.js ile sunucu tarafında oturum yönetimi, çoklu dil desteği (next-intl) ve yetki tabanlı ekran erişimi içeren kurumsal web uygulamaları geliştiriyorum. Robo danışmanlık ve varlık yönetimi portallarında Next.js'in güncel sürümleriyle çalışıyorum."
+  url: "https://nextjs.org/"
+
+- name: React Native
+  logo: /images/sections/skills/react.svg
+  summary: "React Native ile iOS ve Android uygulamaları geliştiriyorum. Yeni mimariyle çalışan güncel sürümlerde, tek kod tabanından birden fazla kuruma hizmet veren white-label bir platform ve bankalara SDK olarak teslim edilen modüller üzerinde çalışıyorum. Gradle ve CocoaPods ile yapılandırma, bağımlılık yönetimi ve App Store / Google Play yayın süreçlerinde deneyimliyim."
+  url: "https://reactnative.dev/"
+
+- name: Expo
+  logo: /images/sections/skills/expo.svg
+  summary: "Kişisel uygulamalarımı (Ustam OBD, Okuli) Expo ile geliştiriyorum: EAS Build, development build'ler ve gerektiğinde kendi yazdığım yerel Expo modülleri (ör. Android klasik Bluetooth bağlantısı)."
+  url: "https://expo.dev/"
+
+- name: Redux Toolkit
+  logo: /images/sections/skills/redux.svg
+  summary: "Uygulama durumunu Redux Toolkit ile yönetiyorum. Slice tabanlı yapı ve redux-persist ile kalıcı durum kullanarak web ve mobil projelerde ölçeklenebilir bir mimari kuruyorum."
+  url: "https://redux-toolkit.js.org/"
+
+- name: Tailwind CSS
+  logo: /images/sections/skills/tailwindcss.svg
+  summary: "Tailwind CSS ile tasarım sistemine uygun, duyarlı arayüzleri hızlıca geliştiriyorum. Next.js projelerinde styled-components ve PrimeReact ile birlikte kullanıyorum."
+  url: "https://tailwindcss.com/"
+
+- name: JavaScript
+  logo: /images/sections/skills/javascript.svg
+  summary: "React, React Native ve Node.js frameworklerini ES6+ standartlarıyla kullanabiliyorum; Babel ve Webpack dönüşümleri konusunda bilgiye sahibim."
+  url: "https://developer.mozilla.org/docs/Web/JavaScript"
+
 - name: Node.js
-  logo: /images/sections/skills/NodeJs.png
-  summary: "Backend tarafında Node.js kullanarak API'ler geliştiriyorum. Express, Joi, Nodemon ve Json web token yapılarını kullandım."
-  url: "https://nodejs.org/en/docs/"
+  logo: /images/sections/skills/nodejs.svg
+  summary: "Backend tarafında Node.js kullanarak API'ler geliştiriyorum. Express, Joi, Nodemon ve JSON Web Token yapılarını kullandım."
+  url: "https://nodejs.org/"
+
+- name: React Native Web
+  logo: /images/sections/skills/react.svg
+  summary: "React Native Web ile web uygulamaları geliştiriyorum ve state management için Redux kullanıyorum. Webpack ile çalışma deneyimine sahibim; React Native Web web geliştirmede ilk tercihim olmasa da profesyonel bir bankacılık projesinde bu teknolojiyi başarıyla kullanıp destek verdim."
+  url: "https://necolas.github.io/react-native-web/"
+
+- name: Jest
+  logo: /images/sections/skills/jest.svg
+  summary: "Jest ile React ve React Native uygulamalarıma unit testler yazabiliyorum. Böylece projelerimin kalitesini ve hatasız çalışabilme oranını artırıyorum."
+  url: "https://jestjs.io/"
 
 - name: Firebase
-  logo: /images/sections/skills/Firebase.png
-  summary: "Projelerin push notification, app distribution ihtiyaçlarını buradan giderebiliyorum, kullanma ve entegrasyon deneyimine sahibim."
+  logo: /images/sections/skills/firebase.svg
+  summary: "Projelerin push notification ve app distribution ihtiyaçlarını Firebase ile karşılıyorum; kullanım ve entegrasyon deneyimine sahibim."
   url: "https://firebase.google.com/"
 
-- name: Azure DevOps
-  logo: /images/sections/skills/azureDevops.png
-  summary: "Projedeki sprintin takibi, ürün yönetiminin ilettiği issueların tamamlanması ve uygulamanın CI/CD süreçleri için kullanabiliyorum."
-  url: "https://azure.microsoft.com/en-us/products/devops"
-
-- name: Jira
-  logo: /images/sections/skills/jira.png
-  summary: "Sprint planlama, backlog yönetimi ve iş takibi için kullanıyorum. Ürün ekibinden gelen talepleri issue'lar üzerinden takip edip sprint içinde tamamlıyorum."
-  url: "https://www.atlassian.com/"
+- name: Flyway
+  logo: /images/sections/skills/flyway.svg
+  summary: "Veritabanı şema değişikliklerini Flyway ile versiyonlanmış migration'lar olarak yönetiyor, ihtiyaç duyulan SQL sorgularını yazıyorum."
+  url: "https://flywaydb.org/"
 
 - name: Docker
-  logo: /images/sections/skills/docker.png
-  summary: "Docker sayesinde uygulamalarımı hızlı ve tutarlı bir şekilde sanallaştırıp dağıtabiliyorum. Docker imajını aldıktan sonra nexus sunucuda build ediyoruz. Çalışma ortamlarının standardizasyonunu sağlayarak takım içinde tutarlı bir geliştirme deneyimi sağlıyoruz."
+  logo: /images/sections/skills/docker.svg
+  summary: "Docker sayesinde uygulamalarımı hızlı ve tutarlı bir şekilde sanallaştırıp dağıtabiliyorum. Docker imajını aldıktan sonra Nexus sunucuda build ediyoruz. Çalışma ortamlarının standardizasyonunu sağlayarak takım içinde tutarlı bir geliştirme deneyimi sağlıyoruz."
   url: "https://www.docker.com/"
 
 - name: Jenkins
-  logo: /images/sections/skills/jenkins.png
-  summary: "Jenkins ile sürekli entegrasyon ve sürekli dağıtım süreçlerini otomatikleştiriyorum. Kodun derlemesi, testlerin çalışması ve üretim ortamına aktarılması süreçlerinde büyük kolaylık sağlıyor."
+  logo: /images/sections/skills/jenkins.svg
+  summary: "Jenkins ile sürekli entegrasyon ve sürekli dağıtım süreçlerini otomatikleştiriyorum. Kodun derlenmesi, testlerin çalışması ve üretim ortamına aktarılması süreçlerinde büyük kolaylık sağlıyor."
   url: "https://www.jenkins.io/"
 
-- name: Jest
-  logo: /images/sections/skills/jest.png
-  summary: "Jest ile React ve React Native uygulamalarıma unit testler yazabiliyorum. Böylece projelerimin kalitesini ve hatasız çalışabilme oranını arttırıyorum."
-  url: "https://jestjs.io/"
+- name: Azure DevOps
+  logo: /images/sections/skills/azuredevops.svg
+  summary: "Projedeki sprintin takibi, ürün yönetiminin ilettiği issue'ların tamamlanması ve uygulamanın CI/CD süreçleri için kullanabiliyorum."
+  url: "https://azure.microsoft.com/products/devops"
+
+- name: Jira
+  logo: /images/sections/skills/jira.svg
+  summary: "Sprint planlama, backlog yönetimi ve iş takibi için kullanıyorum. Ürün ekibinden gelen talepleri issue'lar üzerinden takip edip sprint içinde tamamlıyorum."
+  url: "https://www.atlassian.com/software/jira"
+
+- name: Git
+  logo: /images/sections/skills/git.svg
+  summary: "Git tabanlı geliştirme konusunda deneyimliyim. Çoğunlukla GitHub kullanıyorum; Gitea ile çalışma deneyimim de var. Conventional commits, commitlint ve husky ile düzenli bir commit geçmişi tutuyorum."
+  url: "https://git-scm.com/"
+
+- name: Postman
+  logo: /images/sections/skills/postman.svg
+  summary: "Postman ile JSON tabanlı API'leri tasarlama, oluşturma ve test etme işlemlerini yapıyorum."
+  url: "https://www.postman.com/"
+
+- name: Swagger
+  logo: /images/sections/skills/swagger.svg
+  summary: "REST API belgelendirmesinde Swagger'ın sağladığı kolaylık ve esneklik sayesinde etkin ve anlaşılır API dokümantasyonlarını kullanabiliyorum."
+  url: "https://swagger.io/"
 
 - name: Selenium
-  logo: /images/sections/skills/selenium.png
+  logo: /images/sections/skills/selenium.svg
   summary: "Selenium ile React sayfaları için otomasyon test senaryoları yazabiliyorum. Bu sayede uygulamalarımın kullanıcı etkileşimlerini ve performansını test edebiliyorum."
   url: "https://www.selenium.dev/"
+
+- name: Ionic
+  logo: /images/sections/skills/ionic.svg
+  summary: "Ionic teknolojisinde React üzerinden ilerleyerek, mobil projenin ihtiyacına göre native SDK çıktısı üretebiliyorum. Tek bir kod tabanıyla hem iOS hem de Android platformlarında uyumlu çözümler sunabiliyorum."
+  url: "https://ionicframework.com/"
+
+- name: Electron
+  logo: /images/sections/skills/electron.svg
+  summary: "Electron ile çapraz platform masaüstü uygulamaları geliştirebiliyorum. Electron'un geniş API desteği sayesinde native özelliklere erişerek kullanıcı dostu ve performanslı çözümler üretebiliyorum."
+  url: "https://www.electronjs.org/"

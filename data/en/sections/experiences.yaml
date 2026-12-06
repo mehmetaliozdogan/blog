@@ -27,16 +27,17 @@ experiences:
     name: "İnfina Yazılım A.Ş"
     url: "https://infina.com.tr/"
     location: "İstanbul"
-    overview: "İnfina Yazılım, varlık yönetimi ile portföy saklama yazılımları konusunda sektörünün lider firmasıdır. Birçok banka ve borsaya hizmet vermektedir. Uçtan uca mobil uygulama geliştirme ve var olan bankacılık ve borsa uygulamalarına ekran ekleme gibi süreçlerde bulundum."
+    overview: "İnfina Yazılım, varlık yönetimi ile portföy saklama yazılımları konusunda sektörünün lider firmasıdır; birçok banka, portföy yönetim şirketi ve borsaya hizmet vermektedir. Bu kurumlar için uçtan uca web ve mobil yatırım uygulamaları geliştiriyorum."
   positions:
   - designation: Software Engineer
     start: Mart 2023
     end: Devam ediyor
     responsibilities:
-    - Fibabanka Fon Market geliştirme ve bakım
-    - Burganbank Fon Evreni ve Robo geliştirme ve bakım
-    - Colendi Onay geliştirme ve bakım
-    - Aktifbank N KOLAY robo geliştirme ve bakım
-    - Misyon Yatırım Bankası Fon Market geliştirme ve bakım
-    - Türkiye Ürün Merkez Piyasası geliştirme ve bakım
-    - Deploy süreçlerinin yönetilmesi ve CI-CD süreçlerinin optimizasyonu.
+    - Fibabanka, Burgan Bank, Aktifbank (N Kolay), MyBanka ve Odeabank uygulamalarına SDK olarak entegre edilen fon ve robo danışmanlık modüllerinin geliştirilmesi ve bakımı
+    - Robo danışmanlık platformunun Next.js ile yeni web arayüzü; SSO, yetki tabanlı erişim ve oturum güvenliği
+    - Infleks ürün ailesinde portföy yönetim şirketleri için müşteri ve risk portalları
+    - Tek kod tabanından birden fazla kuruma hizmet veren white-label React Native mobil platform
+    - Türkiye Ürün İhtisas Borsası için emir, nakit ve operasyon süreçlerine yönelik mobil uygulama ve e-şube
+    - Şeker Yatırım mobil uygulamasına fon alım-satım ve emir ekranları
+    - Colendi için uçtan uca şifreli OTP onay uygulaması ve mağaza yayın süreçleri
+    - Jenkins ve Azure DevOps ile deploy ve CI/CD süreçlerinin yönetimi; Flyway ile veritabanı migration'ları

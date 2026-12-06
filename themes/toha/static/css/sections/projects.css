@@ -7,6 +7,8 @@
 
 .projects-section .card .card-img-xs {
   margin-right: 0.5rem;
+  /* app-icon style corners; also hides square corners baked into some store icons */
+  border-radius: 22%;
 }
 
 .card .card-header .sub-title span:nth-child(1) {

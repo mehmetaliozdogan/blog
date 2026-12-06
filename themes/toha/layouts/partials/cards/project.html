@@ -12,8 +12,9 @@
             {{ $logoImage:= resources.Get .logo}}
             {{ if $logoImage }}
             {{/*  svg don't support "Fit" operation   */}}
+            {{/*  shown at 24px; render 3x so raster logos stay sharp on retina screens  */}}
             {{ if ne $logoImage.MediaType.SubType "svg" }}
-              {{ $logoImage = $logoImage.Fit "24x24" }}
+              {{ $logoImage = $logoImage.Fit "72x72" }}
             {{ end }}
 
             <img class="card-img-xs" src="{{ $logoImage.RelPermalink }}" alt="{{ .name }}" />
