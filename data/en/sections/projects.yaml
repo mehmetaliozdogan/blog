@@ -100,7 +100,7 @@ projects:
 - name: Colendi Onay
   logo: /images/sections/projects/colendi-app.png
   role: Software Engineer
-  timeline: "Ağustos 2023 - Devam ediyor"
+  timeline: "Ağustos 2023 - Tamamlandı"
   url: https://www.colendi.com
   summary: Colendi için, ana uygulamaya girişte kullanılmak üzere uçtan uca şifrelenerek veri alışverişi yapan ve OTP doğrulama kodu üreten bir onay uygulaması geliştirildi. Uygulamanın mağaza dağıtım süreçlerinde de yer aldım.
   tags: ["React Native", "TypeScript"]
