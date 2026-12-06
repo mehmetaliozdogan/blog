@@ -19,8 +19,6 @@ buttons:
   filter: "React"
 - name: React Native
   filter: "React Native"
-- name: Expo
-  filter: "Expo"
 
 # your projects
 # Logos: official App Store icons of the client apps, site icons for İnfina/TÜRİB, own app icons for personal projects.
@@ -33,13 +31,6 @@ projects:
   timeline: "Kasım 2026 - Devam ediyor"
   url: https://ustamobd.com/
   summary: Standart ELM327 adaptörle çalışan iOS ve Android OBD-II araç teşhis uygulaması. Arıza kodlarını sade bir dille açıklıyor; 9 sağlık testi, canlı veri ve HUD, servis hatırlatıcıları ve 10 dil desteği sunuyor. Bluetooth LE, Wi-Fi ve Android klasik Bluetooth bağlantıları için yerel Expo modülleri yazdım. Yakında App Store ve Google Play'de.
-  tags: ["Expo", "React Native", "TypeScript"]
-
-- name: Okuli
-  logo: /images/sections/projects/okuli.png
-  role: Kişisel proje
-  timeline: "Kasım 2026 - Devam ediyor"
-  summary: 5–7 yaş çocuklar için okumaya hazırlık uygulaması. Uygulamanın karakteri tilki Piko, çocuk sesli okurken dinleyip yardım ediyor; konuşma tanıma cihaz üzerinde, çevrimdışı çalışıyor.
   tags: ["Expo", "React Native", "TypeScript"]
 
 - name: Infleks White-label Mobil Platform

@@ -34,7 +34,7 @@ skills:
 
 - name: Expo
   logo: /images/sections/skills/expo.svg
-  summary: "Kişisel uygulamalarımı (Ustam OBD, Okuli) Expo ile geliştiriyorum: EAS Build, development build'ler ve gerektiğinde kendi yazdığım yerel Expo modülleri (ör. Android klasik Bluetooth bağlantısı)."
+  summary: "Kişisel uygulamam Ustam OBD'yi Expo ile geliştiriyorum: EAS Build, development build'ler ve gerektiğinde kendi yazdığım yerel Expo modülleri (ör. Android klasik Bluetooth bağlantısı)."
   url: "https://expo.dev/"
 
 - name: Redux Toolkit
