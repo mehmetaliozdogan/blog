@@ -38,6 +38,14 @@ outputs:
 # Enable global emoji support
 enableEmoji: true
 
+# Sidebar group for the event posts (posts reference it with menu.sidebar.parent)
+menu:
+  sidebar:
+  - identifier: blockchain-etkinlikleri
+    name: Blockchain Etkinlikleri
+    url: /posts/
+    weight: 10
+
 # Site parameters
 params:
   # Google Tag Manager container (loads GA4 and other tags), see layouts/partials/gtm-*.html

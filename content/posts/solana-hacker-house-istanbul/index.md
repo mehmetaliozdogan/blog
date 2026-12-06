@@ -1,15 +1,16 @@
 ---
 title: "Solana Hacker House İstanbul"
-date: 2023-02-08T08:06:25+06:00
-description: Solana Hacker House İstanbul
+date: 2023-02-08T10:00:00+03:00
+description: "Solana Hacker House İstanbul'da Solana mühendisleriyle tanıştım, yeni projeleri inceledik. Etkinlikten notlar ve Solana ağına kısa bir bakış."
 menu:
   sidebar:
     name: Solana Hacker House İstanbul
-    identifier: Solana Hacker House
-    weight: 40
+    identifier: solana-hacker-house
+    parent: blockchain-etkinlikleri
+    weight: 20
 hero: boat.jpg
 ---
-Solana hacker house İstanbul etkinliğine katıldım
+Solana Hacker House İstanbul etkinliğine katıldım.
 
 - Solana mühendisleri ve geliştiricileri ile tanıştım.
 - Yakında çıkacak olan projeleri inceledik.

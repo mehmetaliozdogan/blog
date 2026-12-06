@@ -1,8 +1,10 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+{{- /* pages not worth indexing: the theme's search pages (one per language, all at /search/),
+       the disabled notes section and the empty taxonomy lists */ -}}
+{{- $skip := slice "/search/" "/notes/" "/categories/" "/tags/" }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {{- range .Data.Pages }}
-    {{- /* skip the theme's search pages (one per language, all at /search/) */ -}}
-    {{- if and .Permalink (ne .RelPermalink "/search/") }}
+    {{- if and .Permalink (not (in $skip .RelPermalink)) }}
   <url>
     <loc>{{ .Permalink }}</loc>
     {{- if not .Lastmod.IsZero }}

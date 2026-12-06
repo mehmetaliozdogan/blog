@@ -1,0 +1,9 @@
+# Netlify redirects: old demo-named post URLs -> new slugs (301 keeps search rankings)
+/posts/shortcodes                              /posts/solana-hacker-house-istanbul/        301
+/posts/shortcodes/*                            /posts/solana-hacker-house-istanbul/:splat  301
+/posts/markdown-sample                         /posts/blockchain-finans-sektoru/           301
+/posts/markdown-sample/*                       /posts/blockchain-finans-sektoru/:splat     301
+/posts/category/sub-category/rich-content      /posts/solana-crossroads-istanbul/          301
+/posts/category/sub-category/rich-content/*    /posts/solana-crossroads-istanbul/:splat    301
+/posts/category                                /posts/                                     301
+/posts/category/*                              /posts/                                     301
