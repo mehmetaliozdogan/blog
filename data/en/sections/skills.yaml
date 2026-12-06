@@ -24,7 +24,7 @@ skills:
 
 - name: Next.js
   logo: /images/sections/skills/nextjs.svg
-  summary: "Next.js ile sunucu tarafında oturum yönetimi, çoklu dil desteği (next-intl) ve yetki tabanlı ekran erişimi içeren kurumsal web uygulamaları geliştiriyorum. Odeabank Fonkolay ve Infleks varlık yönetimi portallarında Next.js'in güncel sürümleriyle, API route'larını BFF katmanı olarak kullanarak çalışıyorum."
+  summary: "Next.js ile sunucu tarafında oturum yönetimi, çoklu dil desteği (next-intl) ve yetki tabanlı ekran erişimi içeren kurumsal web uygulamaları geliştiriyorum. FinKolay ve Infleks varlık yönetimi portallarında Next.js'in güncel sürümleriyle, API route'larını BFF katmanı olarak kullanarak çalışıyorum."
   url: "https://nextjs.org/"
 
 - name: React Native
@@ -74,7 +74,7 @@ skills:
 
 - name: Vitest
   logo: /images/sections/skills/vitest.svg
-  summary: "Next.js projelerinde Vitest, React Testing Library ve MSW ile bileşen, form ve sayfa testleri yazıyorum. Fonkolay ve Infleks portallarında 240'tan fazla test dosyası oluşturdum."
+  summary: "Next.js projelerinde Vitest, React Testing Library ve MSW ile bileşen, form ve sayfa testleri yazıyorum. FinKolay ve Infleks portallarında 240'tan fazla test dosyası oluşturdum."
   url: "https://vitest.dev/"
 
 - name: Jest

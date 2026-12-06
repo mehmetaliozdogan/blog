@@ -33,8 +33,8 @@ experiences:
     start: Mart 2023
     end: Devam ediyor
     responsibilities:
-    - Fibabanka, Burgan Bank, Aktifbank (N Kolay), MyBanka ve Odeabank uygulamalarına SDK olarak entegre edilen fon ve robo danışmanlık modüllerinin geliştirilmesi ve bakımı
-    - Odeabank Fonkolay fon platformunun Next.js ile yeniden yazılan web arayüzü; SSO, yetki tabanlı erişim ve oturum güvenliği
+    - Fibabanka, Burgan Bank, Aktifbank (N Kolay) ve MyBanka uygulamalarına SDK olarak entegre edilen fon ve robo danışmanlık modüllerinin geliştirilmesi ve bakımı
+    - Fibabanka, Burgan Bank ve Odeabank'ta kullanılan FinKolay fon platformunun (eski adıyla Fonkolay) Next.js ile yeniden yazılan web arayüzü; SSO, yetki tabanlı erişim ve oturum güvenliği
     - Infleks ürün ailesinde portföy yönetim şirketleri için müşteri ve risk portalları
     - Tek kod tabanından birden fazla kuruma hizmet veren white-label React Native mobil platform
     - Frontend'de tasarım sistemiyle çalışma; Figma'daki DS bileşenlerini ve token'ları koda aktarma, Storybook kurulumu, çok markalı tema altyapısı

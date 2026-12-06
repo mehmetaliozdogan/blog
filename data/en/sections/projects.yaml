@@ -49,12 +49,12 @@ projects:
   summary: Şeker Yatırım'ın geliştirme aşamasındaki yeni React Native yatırım uygulaması. Fon alım-satım, emir listesi ve emir detay/iptal ekranlarını Jest testleriyle birlikte geliştirdim.
   tags: ["React Native", "TypeScript"]
 
-- name: Odeabank Fonkolay
-  logo: /images/sections/projects/odeabank-app.png
+- name: FinKolay
+  logo: /images/sections/projects/finkolay.png
   role: Software Engineer
   timeline: "Mayıs 2023 - Devam ediyor"
-  url: https://www.odeabank.com.tr/
-  summary: Odeabank şube personelinin fonları getirisine ve müşteri portföyündeki adedine göre izlediği fon platformu. React ile yazılan ilk sürümde ekranlar, Excel'e aktarma, Jest ve Selenium testleri üzerinde çalıştım. Next.js ile yeniden yazılan sürümde SSO ve form ile giriş, yetki tabanlı ekran erişimi ve boşta kalan oturumu sunucu tarafında kilitleme özelliklerini geliştiriyorum; Vitest ile 120'den fazla test dosyası yazdım.
+  url: https://infina.com.tr/
+  summary: Fibabanka, Burgan Bank ve Odeabank'ta banka personelinin fonları getirisine ve müşteri portföyündeki adedine göre izlediği fon platformu (eski adıyla Fonkolay). React ile yazılan ilk sürümde ekranlar, Excel'e aktarma, Jest ve Selenium testleri üzerinde çalıştım. Next.js ile yeniden yazılan sürümde SSO ve form ile giriş, yetki tabanlı ekran erişimi ve boşta kalan oturumu sunucu tarafında kilitleme özelliklerini geliştiriyorum; Vitest ile 120'den fazla test dosyası yazdım.
   tags: ["Next.js", "React", "TypeScript"]
 
 - name: Infleks Varlık Yönetimi Portalları
