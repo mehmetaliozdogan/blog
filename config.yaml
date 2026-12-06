@@ -61,10 +61,8 @@ params:
     inverted: /images/site/inverted-logo.png
     favicon: /images/site/favicon.png
 
-  # GitHub repo of your site
-  gitRepo: https://github.com/hugo-toha/hugo-toha.github.io
-  # Default branch of your Git repo
-  gitBranch: source
+  # gitRepo/gitBranch removed: they pointed at the theme author's repo and showed a broken
+  # "Bu sayfayı Geliştir" button on every post
 
   # Configure various features of this theme
   features:

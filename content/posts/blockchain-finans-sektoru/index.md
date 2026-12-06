@@ -24,6 +24,6 @@ Blockchain teknolojisi, finans sektöründe bir dizi önemli problemi çözebili
 
 ## Bankaların Blockchain Entegrasyonu
 
-Bankaların çoğu, blockchain teknolojisini kendi sistemlerine entegre etme çalışmalarına başladı. JPMorgan, Quorum platformunu ve JPM Coin'i geliştirdi. Bank of America, blockchain teknolojisi üzerinde çeşitli patentler almak için başvuruda bulundu. Bu bankaların yanı sıra, birçok diğer finans kurumu da blockchain teknolojisinin benimsenmesi ve geliştirilmesine liderlik ediyor.
+Bankaların çoğu, blockchain teknolojisini kendi sistemlerine entegre etme çalışmalarına başladı. JPMorgan ve Bank of America gibi büyük bankaların yanı sıra birçok finans kurumu da bu teknolojinin benimsenmesine ve geliştirilmesine öncülük ediyor.
 
 Bu gelişmeler, blockchain teknolojisinin finans sektörünün geleceği üzerinde önemli bir etkisi olacağını göstermektedir. Blockchain teknolojisi, finansal hizmetlerin dağıtılmasını ve yönetilmesini dönüştürebilir ve finans sektörünü daha şeffaf, etkin ve demokratik hale getirebilir.

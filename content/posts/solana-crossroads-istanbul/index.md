@@ -11,9 +11,9 @@ menu:
 hero: images/crossroads.jpg
 ---
 
-Solana Crossroads İstanbul etkinliğine katıldım; bu yazı, katılımımın bir özeti:
+Solana Crossroads İstanbul 2023 konferansına katıldım. Bu yazı, etkinlikten notlarımın kısa bir özeti.
 
-Solana ekosisteminden farklı aktörlerle tanışma fırsatı buldum ve birçok yeni ve heyecan verici projeyi inceleme ve tartışma imkanı buldum. Ayrıca, bir dizi atölye çalışmasına katıldım, bu atölyelerde Solana blockchain teknolojisi hakkında daha fazla bilgi edinme ve teknolojinin gelişimini tartışma fırsatı buldum.
+Solana ekosisteminden farklı isimlerle tanışma, birçok yeni ve heyecan verici projeyi inceleyip tartışma fırsatı buldum. Katıldığım atölye çalışmalarında da Solana blockchain teknolojisini daha yakından tanıdım ve teknolojinin gelişimi üzerine konuştuk.
 
 ## Blockchain ve Kripto Para Teknolojisinin Gelişimi
 
@@ -21,4 +21,4 @@ Kripto para birimleri ve blockchain teknolojisi, son yıllarda büyük bir geli�
 
 ## Atölye Çalışmaları
 
-Etkinlikte bir dizi atölye çalışması da yer aldı. Bu atölyelerde, Solana'nın teknik detaylarına dalmış ve projelerimizi nasıl daha verimli hale getirebileceğimizi tartıştık. Ayrıca, Solana platformunun en iyi uygulamalarını ve gelecekte neler bekleyebileceğimizi de öğrendik.
+Etkinlikte bir dizi atölye çalışması da yer aldı. Bu atölyelerde Solana'nın teknik detaylarına girip projelerimizi nasıl daha verimli hale getirebileceğimizi tartıştık. Solana platformundaki en iyi uygulamaları ve gelecekte neler bekleyebileceğimizi de öğrendik.

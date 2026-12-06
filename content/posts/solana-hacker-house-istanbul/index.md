@@ -10,21 +10,13 @@ menu:
     weight: 20
 hero: boat.jpg
 ---
-Solana Hacker House İstanbul etkinliğine katıldım.
+Solana Hacker House İstanbul etkinliğine katıldım. Etkinlikte:
 
-- Solana mühendisleri ve geliştiricileri ile tanıştım.
-- Yakında çıkacak olan projeleri inceledik.
+- Solana mühendisleri ve geliştiricileriyle tanıştım.
+- Yakında çıkacak projeleri inceledik.
 
+## Solana ağı nedir?
 
-## Etkinlik içeriği
+Solana, halka açık, açık kaynak kodlu ve merkeziyetsiz bir blok zinciri platformudur. Ağın güvenliği, Proof of Stake (hisse ispatı) ile Proof of History (geçmiş ispatı) mekanizmalarının birlikte kullanılmasıyla sağlanır. Yerel kripto para birimi SOL'dur. Bloomberg, Solana'yı "Ethereum için potansiyel bir uzun vadeli rakip" olarak görüyor. Ethereum gibi Solana'da da akıllı sözleşmeler çalıştırılabilir.
 
-#### Solana ağı nedir?
-
-
-Solana, halka açık, açık kaynak kodlu ve merkezi olmayan blok zinciri platformudur. Hisse ispatı ve geçmiş ispatının birlikteliği ile sağlanır. Dahili kripto para birimi SOL'dur. Bloomberg, Solana'yı "Ethereum için potansiyel bir uzun vadeli rakip" olarak görüyor. Ethereum gibi Solana da akıllı sözleşmelerle etkileşime girebilir.
-
-Solana platformu, çok sayıda bilgisayar tarafından çalıştırıldığında blok zincirinin kullanımının nispeten kolay olacağı algısı, madencilik verimliliği ve ölçeklenebilirliği gibi sebeplerle giderek daha popüler hale geldi. Özellikle algılanan ölçeklenebilirlik, birçok kişinin bunun etkili bir DeFi platformu olacağını düşünmesine neden oluyor. Solana'nın saniyede yaklaşık 50.000 işlemi rahatça gerçekleştirebilen ölçeklendirme yeteneği, aynı zamanda büyük rakiplerinden de daha hızlıdır.
-
-
-{{< video src="/videos/sample.mp4" >}}
-
+Solana; kullanım kolaylığı, verimliliği ve ölçeklenebilirliği sayesinde giderek daha popüler hale geldi. Özellikle ölçeklenebilirliği, birçok kişinin onu etkili bir DeFi platformu olarak görmesini sağlıyor. Saniyede yaklaşık 50.000 işleme ulaşabilen kapasitesiyle büyük rakiplerinden de daha hızlı.

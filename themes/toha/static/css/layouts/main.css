@@ -164,6 +164,11 @@ img.right {
   text-align: justify;
 }
 
+/* justified titles stretch the gaps between words (e.g. long post titles on cards) */
+.card-body .card-title {
+  text-align: left;
+}
+
 .sub-title {
   color: #c0ccda;
   font-size: 10pt;
