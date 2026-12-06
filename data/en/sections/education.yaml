@@ -16,10 +16,6 @@ degrees:
   institution:
     name: İstanbul Topkapı Üniversitesi
     url: "https://www.topkapi.edu.tr/"
-  grade: #(optional)
-    scale: GNO
-    achieved: "2.86"
-    outOf: 4
   publications: #(optional)
   #- title: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   #  url: "#"

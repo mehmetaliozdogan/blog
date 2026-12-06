@@ -18,7 +18,7 @@ company:
 resume: "files/resume.pdf"
 
 # a summary about you
-summary: "İnfina Yazılım şirketinde yazılım mühendisi olarak çalışıyorum. Bankacılık, borsa web ve  mobil uygulamalarına ekranlar geliştiriyoruz. Takım çalışmasını seven, liderlik konusunda sorumluluk alabilen birisiyim. Gelişime açık, dinamik ve her zaman ideallerine ulaşmak için çabalayan bir Yazılım Mühendisiyim."
+summary: "İnfina Yazılım şirketinde yazılım mühendisi olarak çalışıyorum. Bankacılık, borsa web ve mobil uygulamalarına ekranlar geliştiriyoruz. Takım çalışmasını seven, liderlik konusunda sorumluluk alabilen birisiyim. Gelişime açık, dinamik ve her zaman ideallerine ulaşmak için çabalayan bir Yazılım Mühendisiyim."
 # your social links
 # give as many as you want. use font-awesome for the icons.
 socialLinks:
@@ -38,13 +38,14 @@ socialLinks:
   icon: "fab fa-linkedin"
   url: "https://www.linkedin.com/in/mehmet-ali-ozdogan/"
 
-- name: Twitter
+# Font Awesome 5.11 (used by the theme) has no X logo, so the Twitter bird stays
+- name: X (Twitter)
   icon: "fab fa-twitter"
-  url: "https://twitter.com/mr_ozdgnx"
+  url: "https://x.com/mr_ozdgnx"
 
-- name: Facebook
-  icon: "fab fa-facebook"
-  url: "https://www.instagram.com/mr.ozdgnx/?hl=tr"
+- name: Instagram
+  icon: "fab fa-instagram"
+  url: "https://www.instagram.com/mr.ozdgnx/"
 
 # Show your badges
 # You can show your verifiable certificates from https://www.credly.com.
@@ -64,21 +65,6 @@ badges:
 #   name: Artificial Intelligence and Machine Learning
 #   url: "https://www.credly.com/org/grupo-bancolombia/badge/artificial-intelligence-and-machine-learning"
 #   badge: "https://images.credly.com/size/680x680/images/e027514f-9d07-4b29-862f-fe21a8aaebf1/ae.png"
-
-- type: soft-skill-indicator
-  name: Liderlik
-  percentage: 85
-  color: blue
-
-- type: soft-skill-indicator
-  name: Takım Çalışması
-  percentage: 95
-  color: yellow
-
-- type: soft-skill-indicator
-  name: Sıkı Çalışma
-  percentage: 100
-  color: orange
 
 # you can also provide color code instead of the color name
 # - type: soft-skill-indicator

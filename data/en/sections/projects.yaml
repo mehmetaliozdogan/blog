@@ -9,15 +9,16 @@ section:
   # hideTitle: true
 
 # filter buttons
+# "filter" must exactly match one of the project "tags" below (cards use data-category='all, <tags>')
 buttons:
 - name: Tümü
   filter: "all"
-- name: Profesyönel
-  filter: "professional"
-- name: Akademik
-  filter: "academic"
-- name: Hobi
-  filter: "hobby"
+- name: React
+  filter: "React"
+- name: React Native
+  filter: "React Native"
+- name: TypeScript
+  filter: "TypeScript"
 
 # your projects
 projects:
@@ -25,7 +26,7 @@ projects:
 - name: Fibabanka Fon Market
   logo: /images/sections/projects/fiba.png
   role: Software Engineer
-  timeline: "June 2023 -  Continues"
+  timeline: "Haziran 2023 - Devam ediyor"
   repo: https://www.fibabanka.com.tr/yatirim/yatirim-fonlari
   summary: Fibabanka Fon Market SDK'sına öneri alma, geçmiş öneri hesaplama ve dağılımları görüntüleme ekranları entegre edildi.
   tags: ["React Native", "React Native Web", "JavaScript"]
@@ -33,47 +34,47 @@ projects:
 - name: Burganbank Fon Evreni
   logo: /images/sections/projects/burgan.png
   role: Software Engineer
-  timeline: "September 2023 -  Continues"
+  timeline: "Eylül 2023 - Devam ediyor"
   repo: https://www.burgan.com.tr/birikim-yonetimi/yatirim-hizmetleri/yatirim-fonlari/burgan-fon-evreni
-  summary: Burganbank fon evreni, mobil ve web tarafında sdk olarak geliştirlen bir yatırım uygulamasıdır, burada çeşitli geliştirmelerde bulunuldu.
+  summary: Burganbank fon evreni, mobil ve web tarafında SDK olarak geliştirilen bir yatırım uygulamasıdır, burada çeşitli geliştirmelerde bulunuldu.
   tags: ["React", "JavaScript"]
 
 - name: Odeabank Fonkolay
   logo: /images/sections/projects/odeabank.png
   role: Software Engineer
-  timeline: "May 2022 -  Continues"
+  timeline: "Mayıs 2022 - Devam ediyor"
   repo: https://www.odeabank.com.tr/ 
-  summary: Fonkolay, bankanın şube personeli için tasarlanmış, fonları getirisine ve müşteri portfoyündeki adedine göre görüntüleyen, banka personeline yardımcı bir fon modülüdür.
+  summary: Fonkolay, bankanın şube personeli için tasarlanmış, fonları getirisine ve müşteri portföyündeki adedine göre görüntüleyen, banka personeline yardımcı bir fon modülüdür.
   tags: ["React", "JavaScript"]
 
 - name: Colendi Onay
   logo: /images/sections/projects/colendi.png
   role: Software Engineer
-  timeline: "August 2023 -  Continues"
+  timeline: "Ağustos 2023 - Devam ediyor"
   repo: https://www.colendi.com 
-  summary: Colendi kurumu için, ana uygulamaya girişte kullanmak üzere uçtan uça şifrelenerek veri alışverişi gerçekleştiren ve otp doğrulama kodu üreten bir onay uygulaması geliştirildi. Bu uygulamanın market dağıtım süreçlerinde bulunuldu.
+  summary: Colendi kurumu için, ana uygulamaya girişte kullanmak üzere uçtan uca şifrelenerek veri alışverişi gerçekleştiren ve OTP doğrulama kodu üreten bir onay uygulaması geliştirildi. Bu uygulamanın market dağıtım süreçlerinde bulunuldu.
   tags: ["React Native", "TypeScript"]
 
 - name: N Kolay Robo Danışman
   logo: /images/sections/projects/aktif.png
   role: Software Engineer
-  timeline: "September 2024 -  Continues"
+  timeline: "Eylül 2024 - Devam ediyor"
   repo: https://www.nkolay.com/yatirim/n-kolay-robo-danisman-yatirim
-  summary: Aktifbank N Kolay mobil uygulamasına kullanıcının risk profiline göre yatırım yapmasını sağlayan robo danışman sdk'sı mobil uygulamalarına geliştirip entegre edildi.
+  summary: Aktifbank N Kolay mobil uygulamasına kullanıcının risk profiline göre yatırım yapmasını sağlayan robo danışman SDK'sı mobil uygulamalarına geliştirip entegre edildi.
   tags: ["React", "TypeScript"]
   
 - name: MyBanka Fon Pazarı
   logo: /images/sections/projects/misyon.png
   role: Software Engineer
-  timeline: "April 2024 -  Continues"
+  timeline: "Nisan 2024 - Devam ediyor"
   repo: https://mybanka.com/pazarlar/fon-pazari
-  summary: MyBanka mobil uygulamasına, kullanıcıların fon yatırımı yapmasını sağlayan, sdk olarak geliştirilen Fon Pazarı geliştirilip entegre edildi.
+  summary: MyBanka mobil uygulamasına, kullanıcıların fon yatırımı yapmasını sağlayan, SDK olarak geliştirilen Fon Pazarı geliştirilip entegre edildi.
   tags: ["React", "TypeScript"]
 
 - name: Türkiye Ürün ve İhtisas Borsası
   logo: /images/sections/projects/turib_logo.png
   role: Software Engineer
-  timeline: "April 2024 -  Continues"
+  timeline: "Nisan 2024 - Devam ediyor"
   repo: https://www.turib.com.tr/
   summary: Ürün piyasası aracı kurumları için emir gönderimi, emir takibi, nakit çekimi ve operasyonel işlemler için, kurum bazlı mobil uygulama ve e-şube profillenmiş şekilde geliştirildi.
   tags: ["React Native", "React", "TypeScript"]

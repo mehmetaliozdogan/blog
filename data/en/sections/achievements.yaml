@@ -10,13 +10,15 @@ section:
 
 # Your achievements achievements
 achievements:
-- title: Near Certified Developer
+- title: Near Sertifikalı Geliştirici
   image: /images/sections/achievements/Near-Certified-Developer.jpg
-  summary: I presented my developed application and was eligible to receive Nft a Near Developer Certificate.
-- title: Participant
+  summary: Near Protocol geliştirici eğitiminin sonunda geliştirdiğim uygulamayı sundum ve NFT olarak verilen Near Geliştirici Sertifikası'nı almaya hak kazandım.
+# sport.jpg is a photo from Solana Hacker House İstanbul
+- title: Solana Hacker House İstanbul
   image: /images/sections/achievements/sport.jpg
-  summary: Solana Hacker House İstanbul
-- title: Participant
+  summary: Katılımcı olarak Solana mühendisleri ve geliştiricileriyle tanıştım, ekosistemde yakında çıkacak projeleri inceledik.
+# graduation-cap.jpg is a photo from Solana Crossroads İstanbul 2023
+- title: Solana Crossroads İstanbul 2023
   image: /images/sections/achievements/graduation-cap.jpg
-  summary: Solana Hacker House İstanbul
+  summary: Komünite ve yazılımcılar için düzenlenen Solana konferansına katıldım; atölye çalışmalarında Solana blockchain teknolojisini ve gelişimini tartıştık.
 

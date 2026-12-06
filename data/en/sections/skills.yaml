@@ -46,9 +46,9 @@ skills:
   summary: "Ionic teknolojisinde React üzerinden ilerleyerek, mobil projenin ihtiyacına göre native SDK çıktısı üretebiliyorum. Bunun yanı sıra, tek bir kod tabanıyla hem iOS hem de Android platformlarında uyumlu çözümler sunabiliyorum."
   url: "https://ionicframework.com/"
 
-- name: Elektron
+- name: Electron
   logo: /images/sections/skills/elektron.png
-  summary: "Elektron kullanarak, masaüstü uygulamalar yazabiliyorum ve çapraz platform desteği sunan uygulamalar geliştirebiliyorum. Ayrıca, Electron'un geniş API desteği sayesinde native özelliklere erişim sağlayarak kullanıcı dostu ve performanslı çözümler üretebiliyorum."
+  summary: "Electron kullanarak, masaüstü uygulamalar yazabiliyorum ve çapraz platform desteği sunan uygulamalar geliştirebiliyorum. Ayrıca, Electron'un geniş API desteği sayesinde native özelliklere erişim sağlayarak kullanıcı dostu ve performanslı çözümler üretebiliyorum."
   url: "https://www.electronjs.org/"
 
 - name: Next.js
@@ -73,13 +73,8 @@ skills:
 
 - name: Firebase
   logo: /images/sections/skills/Firebase.png
-  summary: "Projelerin push notification, app distribution ihtiyaçlarını buradan giderebiliyorum, kullanma ve entegrasyon deneyeimine sahibim."
+  summary: "Projelerin push notification, app distribution ihtiyaçlarını buradan giderebiliyorum, kullanma ve entegrasyon deneyimine sahibim."
   url: "https://firebase.google.com/"
-
-- name: App Center
-  logo: /images/sections/skills/appCenter.png
-  summary: "Projelerin push notification, app distribution ihtiyaçlarını buradan giderebiliyorum, ayrıca code-push kullanabiliyorum. Kullanma ve entegrasyon deneyeimine sahibim."
-  url: "https://appcenter.ms/"
 
 - name: Azure DevOps
   logo: /images/sections/skills/azureDevops.png
@@ -88,7 +83,7 @@ skills:
 
 - name: Jira
   logo: /images/sections/skills/jira.png
-  summary: "Projedeki sprintin takibi, ürün yönetiminin ilettiği issueların tamamlanması ve uygulamanın CI/CD süreçleri için kullanabiliyorum."
+  summary: "Sprint planlama, backlog yönetimi ve iş takibi için kullanıyorum. Ürün ekibinden gelen talepleri issue'lar üzerinden takip edip sprint içinde tamamlıyorum."
   url: "https://www.atlassian.com/"
 
 - name: Docker

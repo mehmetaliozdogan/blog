@@ -3,7 +3,7 @@ baseURL: https://www.mehmetaliozdogan.com/
 # Generate /robots.txt from layouts/robots.txt (includes the sitemap URL)
 enableRobotsTXT: true
 
-languageCode: en-US
+languageCode: tr
 title: "Mehmet Ali"
 theme: "toha"
 

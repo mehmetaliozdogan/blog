@@ -26,13 +26,15 @@
     {{ $sections = (index site.Data site.Language.Lang).sections }}
   {{ end }}
 
-  {{ $copyrightNotice := "© 2025 Copyright."}}
+  {{ $copyrightNotice := "© {year} Copyright."}}
   {{ if (index site.Data site.Language.Lang).site }}
     {{ $siteConfig := (index site.Data site.Language.Lang).site }}
     {{ if $siteConfig.copyright }}
       {{ $copyrightNotice = $siteConfig.copyright }}
     {{ end }}
   {{ end }}
+  {{/* "{year}" in the copyright notice becomes the build year */}}
+  {{ $copyrightNotice = replace $copyrightNotice "{year}" (string now.Year) }}
 
 
   {{ $disclaimer := "" }}

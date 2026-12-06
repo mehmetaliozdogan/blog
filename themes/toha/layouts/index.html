@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.Language.Lang }}">
+<html lang="{{ site.LanguageCode | default "en" }}">
   <head>
     {{- partial "gtm-head.html" . }}
     <title>{{- .Site.Title -}}</title>
