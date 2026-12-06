@@ -9,6 +9,9 @@ menu:
     parent: blockchain-etkinlikleri
     weight: 20
 hero: boat.jpg
+# link previews (Open Graph) use the event photo
+images:
+- boat.jpg
 ---
 Solana Hacker House İstanbul etkinliğine katıldım. Etkinlikte:
 

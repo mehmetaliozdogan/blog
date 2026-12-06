@@ -33,6 +33,8 @@
 .post-card-holder .post-card {
   width: calc(100% / 3);
   display: inline-flex;
+  /* search results are inline boxes: align their tops instead of their text baselines */
+  vertical-align: top;
 }
 
 .post-card-holder .card {

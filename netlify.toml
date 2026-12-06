@@ -1,0 +1,6 @@
+# Netlify build settings. The build command and publish directory stay in the Netlify UI;
+# this file only pins the Hugo version.
+[build.environment]
+  # Netlify's default Hugo is 0.85 (2021); the templates now use current Hugo functions
+  # (hugo.Data, site.Language.Locale, ...) and need this version or newer.
+  HUGO_VERSION = "0.171.1"

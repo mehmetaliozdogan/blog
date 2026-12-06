@@ -16,6 +16,8 @@ bin-release/
 
 # Hugo
 public/
+resources/_gen/
+.hugo_build.lock
 
 # Backup Files
 *.markdown~

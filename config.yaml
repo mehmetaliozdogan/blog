@@ -3,7 +3,7 @@ baseURL: https://www.mehmetaliozdogan.com/
 # Generate /robots.txt from layouts/robots.txt (includes the sitemap URL)
 enableRobotsTXT: true
 
-languageCode: tr
+locale: tr-TR
 title: "Mehmet Ali"
 theme: "toha"
 
@@ -11,7 +11,7 @@ theme: "toha"
 # For any more details, you can check the official documentation: https://gohugo.io/content-management/multilingual/
 languages:
   en:
-    languageName: English
+    label: English
     weight: 1
 
 # Force a locale to be use, really useful to develop the application ! Should be commented in production, the "weight" should rocks.
@@ -60,6 +60,10 @@ params:
     main: /images/site/main-logo.png
     inverted: /images/site/inverted-logo.png
     favicon: /images/site/favicon.png
+
+  # fallback share image for pages without their own (used by Hugo's Open Graph partial)
+  images:
+  - images/og-image.jpg
 
   # gitRepo/gitBranch removed: they pointed at the theme author's repo and showed a broken
   # "Bu sayfayı Geliştir" button on every post

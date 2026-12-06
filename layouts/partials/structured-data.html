@@ -1,0 +1,60 @@
+{{- /* JSON-LD for search engines: Person + WebSite on the home page, BlogPosting on posts.
+       Everything comes from the data files and front matter, so it follows the visible content. */ -}}
+{{- $data := index hugo.Data site.Language.Lang -}}
+{{- $author := $data.author -}}
+{{- $about := $data.sections.about -}}
+{{- $home := site.Home.Permalink -}}
+{{- $personID := printf "%s#person" $home -}}
+{{- $avatar := "" -}}
+{{- with resources.Get $author.image }}{{ $avatar = .Permalink }}{{ end -}}
+
+{{- if .IsHome -}}
+  {{- $sameAs := slice -}}
+  {{- range $about.socialLinks -}}
+    {{- /* profile URLs only; the e-mail entry is not a URL */ -}}
+    {{- if hasPrefix .url "http" }}{{ $sameAs = $sameAs | append .url }}{{ end -}}
+  {{- end -}}
+  {{- $skills := slice -}}
+  {{- range $data.sections.skills.skills }}{{ $skills = $skills | append .name }}{{ end -}}
+  {{- $person := dict
+      "@type" "Person"
+      "@id" $personID
+      "name" $author.name
+      "url" $home
+      "image" $avatar
+      "jobTitle" $about.designation
+      "worksFor" (dict "@type" "Organization" "name" $about.company.name "url" $about.company.url)
+      "knowsAbout" $skills
+      "sameAs" $sameAs
+  -}}
+  {{- $schools := slice -}}
+  {{- range $data.sections.education.degrees -}}
+    {{- with .institution }}{{ $schools = $schools | append (dict "@type" "CollegeOrUniversity" "name" .name "url" .url) }}{{ end -}}
+  {{- end -}}
+  {{- with $schools }}{{ $person = merge $person (dict "alumniOf" .) }}{{ end -}}
+  {{- $website := dict
+      "@type" "WebSite"
+      "@id" (printf "%s#website" $home)
+      "url" $home
+      "name" $author.name
+      "inLanguage" site.Language.Locale
+      "publisher" (dict "@id" $personID)
+  -}}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $person $website) | jsonify | safeJS }}</script>
+
+{{- else if and .IsPage (eq .Section "posts") -}}
+  {{- $post := dict
+      "@context" "https://schema.org"
+      "@type" "BlogPosting"
+      "headline" .Title
+      "description" .Description
+      "datePublished" (.Date.Format "2006-01-02T15:04:05-07:00")
+      "dateModified" (.Lastmod.Format "2006-01-02T15:04:05-07:00")
+      "inLanguage" site.Language.Locale
+      "url" .Permalink
+      "mainEntityOfPage" .Permalink
+      "image" (partial "helpers/get-hero.html" . | absURL)
+      "author" (dict "@type" "Person" "@id" $personID "name" $author.name "url" $home)
+  -}}
+  <script type="application/ld+json">{{ $post | jsonify | safeJS }}</script>
+{{- end -}}

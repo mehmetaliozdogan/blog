@@ -21,5 +21,6 @@ openGraph:
   title: Mehmet Ali Özdoğan
   type: website
   description: "Yazılım mühendisi Mehmet Ali Özdoğan: React, Next.js ve React Native ile bankalar ve portföy yönetim şirketleri için web ve mobil yatırım uygulamaları geliştiriyorum."
-  image: images/author/john.png
+  # 1200x630 social preview card; must live in static/ to be served at this path
+  image: images/og-image.jpg
   url: https://www.mehmetaliozdogan.com/
