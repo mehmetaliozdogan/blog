@@ -1,7 +1,9 @@
 ---
 title: "Solana Hacker House İstanbul"
 date: 2023-02-08T10:00:00+03:00
-description: "Solana Hacker House İstanbul'da Solana mühendisleriyle tanıştım, yeni projeleri inceledik. Etkinlikten notlar ve Solana ağına kısa bir bakış."
+description: &summary "Solana Hacker House İstanbul'da Solana mühendisleriyle tanıştım, yeni projeleri inceledik. Etkinlikten notlar ve Solana ağına kısa bir bakış."
+# card text on the home page and the post list (same as the description)
+summary: *summary
 menu:
   sidebar:
     name: Solana Hacker House İstanbul

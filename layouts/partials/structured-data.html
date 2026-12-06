@@ -1,5 +1,6 @@
 {{- /* JSON-LD for search engines: Person + WebSite on the home page, BlogPosting on posts.
-       Everything comes from the data files and front matter, so it follows the visible content. */ -}}
+       Everything comes from the data files and front matter, so it follows the visible content.
+       It overrides toha v4's own structured-data.html (params.features.structuredData). */ -}}
 {{- $data := index hugo.Data site.Language.Lang -}}
 {{- $author := $data.author -}}
 {{- $about := $data.sections.about -}}
@@ -53,7 +54,7 @@
       "inLanguage" site.Language.Locale
       "url" .Permalink
       "mainEntityOfPage" .Permalink
-      "image" (partial "helpers/get-hero.html" . | absURL)
+      "image" (partial "helpers/get-hero.html" .).Permalink
       "author" (dict "@type" "Person" "@id" $personID "name" $author.name "url" $home)
   -}}
   <script type="application/ld+json">{{ $post | jsonify | safeJS }}</script>

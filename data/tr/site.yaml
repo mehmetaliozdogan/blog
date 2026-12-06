@@ -1,0 +1,29 @@
+# Copyright Notice
+# "{year}" is replaced with the current year at build time (see layouts/partials/footer.html)
+copyright: "© {year} Mehmet Ali Özdoğan"
+
+# A disclaimer notice for the footer. Make sure you have set "params.footer.disclaimer.enable: true" in your `config.yaml` file.
+disclaimer: "This theme is under MIT license. So, you can use it for non-commercial, commercial, or private uses.
+You can modify or distribute the theme without requiring any permission from the theme author.
+However, the theme author does not provide any warranty or takes any liability for any issue with the theme."
+
+# Short name in the navbar; the home page's browser-tab title is `title` in config.yaml.
+navBarTitle: "Mehmet Ali"
+
+# Meta description for your site.  This will help the search engines to find your site.
+description: "Yazılım mühendisi Mehmet Ali Özdoğan: React, Next.js ve React Native ile bankalar ve portföy yönetim şirketleri için web ve mobil yatırım uygulamaları geliştiriyorum."
+
+# specify the list of custom menus that you want to show in the top navbar.
+# they will be separated by a divider from the main menus.
+#customMenus:
+# - name: Docs
+#   url: https://toha-guides.netlify.app/posts/
+
+# Specify OpenGraph Headers
+openGraph:
+  title: "Mehmet Ali Özdoğan | Yazılım Mühendisi"
+  type: website
+  description: "Yazılım mühendisi Mehmet Ali Özdoğan: React, Next.js ve React Native ile bankalar ve portföy yönetim şirketleri için web ve mobil yatırım uygulamaları geliştiriyorum."
+  # 1200x630 social preview card; must live in static/ to be served at this path
+  image: images/og-image.jpg
+  url: https://www.mehmetaliozdogan.com/

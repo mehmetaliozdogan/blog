@@ -1,4 +1,0 @@
-{{- /* Turkish long date, e.g. "8 Şubat 2023". Hugo 0.85 can't localize month names, so map them here.
-       Usage: {{ partial "helpers/date-tr.html" .Date }} */ -}}
-{{- $months := slice "Ocak" "Şubat" "Mart" "Nisan" "Mayıs" "Haziran" "Temmuz" "Ağustos" "Eylül" "Ekim" "Kasım" "Aralık" -}}
-{{- printf "%s %s %s" (.Format "2") (index $months (sub (int (.Format "1")) 1)) (.Format "2006") -}}

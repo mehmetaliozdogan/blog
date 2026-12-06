@@ -1,6 +1,29 @@
-# Netlify build settings. The build command and publish directory stay in the Netlify UI;
-# this file only pins the Hugo version.
+# Netlify build settings. These override the build command and publish directory set in the
+# Netlify UI.
+#
+# Before this command runs, Netlify installs the npm packages from package.json (Bootstrap,
+# Font Awesome, ...) that the toha theme bundles. Hugo then needs Dart Sass to compile the
+# theme's SCSS: the command downloads the official release, checks its SHA-256, and puts it
+# on PATH.
+
+[build]
+  publish = "public"
+  command = """\
+    curl -sSfL -o /tmp/dart-sass.tar.gz \
+      "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && \
+    echo "${DART_SASS_SHA256}  /tmp/dart-sass.tar.gz" | sha256sum -c - && \
+    mkdir -p "${HOME}/.local" && \
+    tar -C "${HOME}/.local" -xzf /tmp/dart-sass.tar.gz && \
+    export PATH="${HOME}/.local/dart-sass:${PATH}" && \
+    hugo --gc \
+    """
+
 [build.environment]
-  # Netlify's default Hugo is 0.85 (2021); the templates now use current Hugo functions
-  # (hugo.Data, site.Language.Locale, ...) and need this version or newer.
+  # The templates use current Hugo functions (hugo.Data, site.Language.Locale, ...);
+  # toha v4 needs Hugo 0.163 or newer.
   HUGO_VERSION = "0.171.1"
+  # When changing the version, take the SHA-256 of dart-sass-<version>-linux-x64.tar.gz
+  # from the release's assets on https://github.com/sass/dart-sass/releases
+  DART_SASS_VERSION = "1.108.2"
+  DART_SASS_SHA256 = "32d2eb5b83cbc180fce9657ff3c57401a9006c59eccfe0bfdde0aa755a66d42f"
+  NODE_VERSION = "22"

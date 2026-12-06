@@ -1,0 +1,176 @@
+# More documentation here: https://github.com/nicksnyder/go-i18n
+[home]
+other = "בית"
+
+[posts]
+other = "פוסטים"
+
+[toc_heading]
+other = "תוכן העניינים"
+
+[tags]
+other = "תגים"
+
+[categories]
+other = "קטגוריות"
+
+[at]
+other = "ב"
+
+[resume]
+other = "הקורות החיים שלי"
+
+[navigation]
+other = "ניווט"
+
+[contact_me]
+other = "צור קשר:"
+
+[email]
+other = "דוא\"ל"
+
+[phone]
+other = "טלפון"
+
+[newsletter_text]
+other = "הישאר מעודכן עם התראות בדוא\"ל"
+
+[newsletter_input_placeholder]
+other = "הכנס דוא\"ל"
+
+[newsletter_warning]
+other = "על ידי הזנת כתובת הדוא\"ל שלך, אתה מסכים לקבל את הניוזלטר של אתר זה."
+
+[submit]
+other = "שלח"
+
+[hugoAttributionText]
+other = "מופעל ע\"י"
+
+[prev]
+other = "הקודם"
+
+[next]
+other = "הבא"
+
+[share_on]
+other = "שתף ב"
+
+[improve_this_page]
+other = "שפר את הדף הזה"
+
+[out_of]
+other = "מתוך"
+
+[publications]
+other = "פרסומים"
+
+[taken_courses]
+other = "קורסים"
+
+[course_name]
+other = "שם הקורס"
+
+[total_credit]
+other = "נקודות זכות סך הכל"
+
+[obtained_credit]
+other = "נקודות זכות שהושגו"
+
+[extracurricular_activities]
+other = "פעילויות חוץ לימודיות"
+
+[show_more]
+other = "הצג יותר"
+
+[show_less]
+other = "הצג פחות"
+
+[responsibilities]
+other = "אחריות:"
+
+[present]
+other = "נוכחי"
+
+[comments_javascript]
+other = "אנא הפעל את JavaScript כדי לראות את"
+
+[comments_by]
+other = "תגובות מופעלות ע\"י"
+
+[read]
+other = "קרא"
+
+[project_star]
+other = "כוכב"
+
+[project_details]
+other = "פרטים"
+
+[publication_doi]
+other = "DOI"
+
+[publication_arxiv]
+other = "arXiv"
+
+[err_404]
+other = "הדף שאתה מחפש אינו קיים עדיין."
+
+[more]
+other = "עוד"
+
+[view_certificate]
+other = "צפה בתעודה"
+
+[notes]
+other = "הערות"
+
+[disclaimer_text]
+other = "הבהרת אחריות"
+
+[search]
+other = "חיפוש"
+
+[load_more_posts]
+other = "טעינת פוסטים נוספים"
+
+[loading_posts]
+other = "הפוסטים נטענים…"
+
+[posts_loaded]
+other = "נטענו פוסטים נוספים."
+
+[all_posts_loaded]
+other = "כל הפוסטים נטענו."
+
+[posts_load_error]
+other = "לא ניתן לטעון פוסטים נוספים. נסו שוב או השתמשו בקישורי העמודים למטה."
+
+# Code panel labels fall back to English until translated.
+[code_block_code]
+other = "Code"
+
+[code_block_copy]
+other = "Copy"
+
+[code_block_copied]
+other = "Copied!"
+
+[code_block_copy_error]
+other = "Copy failed. Try again."
+
+[code_block_show_all]
+one = "Show all {{ .Count }} line"
+other = "Show all {{ .Count }} lines"
+
+[code_block_show_less]
+other = "Show fewer lines"
+
+[skill_details_view]
+other = "View details"
+
+[skill_details_close]
+other = "Close skill details"
+
+[skill_details_within]
+other = "Within {{ .Name }}"

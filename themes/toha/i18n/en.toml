@@ -1,114 +1,182 @@
 # More documentation here: https://github.com/nicksnyder/go-i18n
 [home]
-other = "Anasayfa"
+other = "Home"
 
 [posts]
-other = "Yazılar"
+other = "Posts"
+
+[blog]
+other = "Blog"
 
 [toc_heading]
-other = "İçindekiler"
+other = "Table of Contents"
+
+[tags]
+other = "Tags"
+
+[categories]
+other = "Categories"
 
 [at]
-other = "-"
+other = "at"
 
 [resume]
-other = "Özgeçmişimi İndir"
+other = "My resume"
 
 [navigation]
-other = "Menü"
+other = "Navigation"
 
 [contact_me]
-other = "Benimle İletişime Geçin:"
+other = "Contact me:"
 
 [email]
 other = "Email"
 
 [phone]
-other = "Telefon"
+other = "Phone"
 
 [newsletter_text]
-other = "Email bildirimleri ile güncel kalın"
+other = "Stay up to date with email notification"
 
 [newsletter_input_placeholder]
-other = "Email giriniz"
+other = "Enter email"
 
 [newsletter_warning]
-other = "Email adresinizi girerek güncel yazıların mail adresinize gelmesini kabul etmiş olursunuz"
+other = "By entering your email address, you agree to receive the newsletter of this website."
 
 [submit]
-other = "Gönder"
+other = "Submit"
 
 [hugoAttributionText]
 other = "Powered by"
 
 [prev]
-other = "Geri"
+other = "Prev"
 
 [next]
-other = "İleri"
+other = "Next"
+
+[share_on]
+other = "Share on"
 
 [improve_this_page]
-other = "Bu sayfayı Geliştir"
+other = "Improve this page"
 
 [out_of]
-other = "/"
+other = "out of"
 
 [publications]
-other = "Yayınlar"
+other = "Publications"
 
 [taken_courses]
-other = "Aldığım Kurslar"
+other = "Taken Courses"
 
 [course_name]
-other = "Kurs Adı"
+other = "Course Name"
 
 [total_credit]
-other = "Kredi"
+other = "Total Credit"
 
 [obtained_credit]
-other = "Kazanılan kredi"
+other = "Obtained Credit"
 
 [extracurricular_activities]
-other = "Müfredat dışı etkinlikler"
+other = "Extracurricular Activities"
 
 [show_more]
-other = "Daha fazla"
+other = "Show More"
 
 [show_less]
-other = "Daha az"
+other = "Show Less"
 
 [responsibilities]
-other = "Sorumluluklarım: "
+other = "Responsibilities:"
 
 [present]
-other = "Şu an"
+other = "Present"
 
 [comments_javascript]
-other = "Görüntülemek için Javascript etkinleştirin"
+other = "Please enable JavaScript to view the"
 
 [comments_by]
 other = "comments powered by"
 
 [read]
-other = "Devamını oku"
+other = "Read"
 
 [project_star]
-other = "Yıldız"
+other = "Star"
 
 [project_details]
-other = "Detaylar"
+other = "Details"
+
+[publication_doi]
+other = "DOI"
+
+[publication_arxiv]
+other = "arXiv"
 
 [err_404]
-other = "Sayfayı bulamadık. Muhtemelen Mehmet Ali Kaçırdı."
+other = "The page you are looking for is not there yet."
 
 [more]
-other = "Daha"
+other = "More"
 
 [view_certificate]
-other = "Sertifikayı görüntüle"
+other = "View Certificate"
 
 [notes]
-other = "Notlar"
+other = "Notes"
 
 [disclaimer_text]
-other = "Sorumluluk bildirimi"
+other = "Liability Notice"
+
+[search]
+other = "Search"
+
+[minute]
+one = "minute"
+other = "minutes"
+
+[load_more_posts]
+other = "Load more posts"
+
+[loading_posts]
+other = "Loading posts…"
+
+[posts_loaded]
+other = "More posts loaded."
+
+[all_posts_loaded]
+other = "All posts loaded."
+
+[posts_load_error]
+other = "Unable to load more posts. Try again or use the page links below."
+
+[code_block_code]
+other = "Code"
+
+[code_block_copy]
+other = "Copy"
+
+[code_block_copied]
+other = "Copied!"
+
+[code_block_copy_error]
+other = "Copy failed. Try again."
+
+[code_block_show_all]
+one = "Show all {{ .Count }} line"
+other = "Show all {{ .Count }} lines"
+
+[code_block_show_less]
+other = "Show fewer lines"
+
+[skill_details_view]
+other = "View details"
+
+[skill_details_close]
+other = "Close skill details"
+
+[skill_details_within]
+other = "Within {{ .Name }}"

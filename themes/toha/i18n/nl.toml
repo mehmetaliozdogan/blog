@@ -1,0 +1,178 @@
+[home]
+other = "Hoofdpagina"
+
+[posts]
+other = "Posts"
+
+[blog]
+other = "Blog"
+
+[toc_heading]
+other = "Inhoudsopgave"
+
+[tags]
+other = "Tags"
+
+[categories]
+other = "Categorieën"
+
+[at]
+other = "bij"
+
+[resume]
+other = "Curriculum Vitae"
+
+[navigation]
+other = "Navigatie"
+
+[contact_me]
+other = "Contactgegevens"
+
+[email]
+other = "E-Mail"
+
+[phone]
+other = "Telefoon"
+
+[newsletter_text]
+other = "Ontvang updates via email"
+
+[newsletter_input_placeholder]
+other = "Email ingeven"
+
+[newsletter_warning]
+other = "Door uw e-mailadres in te voeren, gaat u akkoord met het ontvangen van de nieuwsbrief van deze website."
+
+[submit]
+other = "Opslaan"
+
+[hugoAttributionText]
+other = "Mogelijk gemaakt met"
+
+[prev]
+other = "Vorige"
+
+[next]
+other = "Volgende"
+
+[share_on]
+other = "Delen op"
+
+[improve_this_page]
+other = "Deze pagina verbeteren"
+
+[out_of]
+other = "van de"
+
+[publications]
+other = "Publicaties"
+
+[taken_courses]
+other = "Gevolgde cursussen"
+
+[course_name]
+other = "Cursus naam"
+
+[total_credit]
+other = "Totaal krediet"
+
+[obtained_credit]
+other = "Krediet verkregen"
+
+[extracurricular_activities]
+other = "Buitenschoolse activiteiten"
+
+[show_more]
+other = "Bekijk meer"
+
+[show_less]
+other = "Laat minder zien"
+
+[responsibilities]
+other = "Verantwoordelijkheden:"
+
+[present]
+other = "Heden"
+
+# [comments_javascript]
+# other = "Please enable JavaScript to view the"
+
+# [comments_by]
+# other = "comments powered by"
+
+# [read]
+# other = "Read"
+
+# [project_star]
+# other = "Star"
+
+[project_details]
+other = "Details"
+
+[publication_doi]
+other = "DOI"
+
+[publication_arxiv]
+other = "arXiv"
+
+[err_404]
+other = "De pagina waar je voor zoekt bestaat nog niet."
+
+[more]
+other = "Meer"
+
+[view_certificate]
+other = "Bekijk certificaat"
+
+[notes]
+other = "Opmerkingen"
+
+[disclaimer_text]
+other = "Aansprakelijkheidsverklaring"
+
+[search]
+other = "Zoek"
+
+[load_more_posts]
+other = "Meer berichten laden"
+
+[loading_posts]
+other = "Berichten worden geladen…"
+
+[posts_loaded]
+other = "Meer berichten zijn geladen."
+
+[all_posts_loaded]
+other = "Alle berichten zijn geladen."
+
+[posts_load_error]
+other = "Meer berichten konden niet worden geladen. Probeer het opnieuw of gebruik de paginalinks hieronder."
+
+# Code panel labels fall back to English until translated.
+[code_block_code]
+other = "Code"
+
+[code_block_copy]
+other = "Copy"
+
+[code_block_copied]
+other = "Copied!"
+
+[code_block_copy_error]
+other = "Copy failed. Try again."
+
+[code_block_show_all]
+one = "Show all {{ .Count }} line"
+other = "Show all {{ .Count }} lines"
+
+[code_block_show_less]
+other = "Show fewer lines"
+
+[skill_details_view]
+other = "View details"
+
+[skill_details_close]
+other = "Close skill details"
+
+[skill_details_within]
+other = "Within {{ .Name }}"

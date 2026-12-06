@@ -1,0 +1,12 @@
+// Site styles on top of toha v4.17.0 (this file replaces the theme's empty override.scss).
+
+// Logos are rendered at 72px (see layouts/partials/cards/project.html and skill-content.html)
+// and shown at 24px: keep their proportions instead of stretching them into the square box.
+.card-img-xs {
+  object-fit: contain;
+}
+
+// App-icon style corners for project logos; also hides square corners baked into some store icons.
+.projects-section .card .card-img-xs {
+  border-radius: 22%;
+}

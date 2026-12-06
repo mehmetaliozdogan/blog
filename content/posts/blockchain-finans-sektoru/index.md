@@ -1,7 +1,9 @@
 ---
 title: "Blockchain'in Finans Sektörüne Evrimi"
 date: 2023-02-08T12:00:00+03:00
-description: "Blockchain teknolojisinin fon ve hisse senedi saklamada, bankacılıkta ve finans sektöründeki yeri üzerine bir değerlendirme."
+description: &summary "Blockchain teknolojisinin fon ve hisse senedi saklamada, bankacılıkta ve finans sektöründeki yeri üzerine bir değerlendirme."
+# card text on the home page and the post list (same as the description)
+summary: *summary
 menu:
   sidebar:
     name: Blockchain ve Finans

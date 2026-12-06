@@ -1,0 +1,21 @@
+{{- /* Site override of toha v4.17.0 layouts/partials/cards/skill-content.html. Only change: logos are
+       rendered at 72x72 instead of 24x24, so the 24px logo stays sharp on high-density (retina)
+       screens. */ -}}
+<div class="card-head d-flex">
+  {{ if .logo }}
+    {{ $logoImage := resources.Get .logo }}
+    {{/* SVG resources do not support Fit. */}}
+    {{ if ne $logoImage.MediaType.SubType "svg" }}
+      {{ $logoImage = $logoImage.Fit "72x72" }}
+    {{ end }}
+    <img class="card-img-xs" src="{{ $logoImage.RelPermalink }}" alt="{{ .name }}" />
+  {{ end }}
+  <h5 class="card-title">
+    {{ if and ._detailsID .url }}<a href="{{ .url }}" title="{{ .name }}" target="_blank" rel="noopener">{{ end }}
+    {{ if and (not .logo) .icon }}<span class="{{ .icon }}"> {{ .name }}</span>{{ else }}{{ .name }}{{ end }}
+    {{ if and ._detailsID .url }}</a>{{ end }}
+  </h5>
+</div>
+<div class="card-body text-justify pt-1 pb-1">
+  <p class="card-text">{{ .summary | markdownify }}</p>
+</div>

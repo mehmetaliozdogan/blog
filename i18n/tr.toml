@@ -1,0 +1,60 @@
+# Site overrides of the theme's Turkish UI strings (themes/toha/i18n/tr.toml).
+# Only the keys below differ from the theme; everything else comes from the theme.
+
+# Button on the About section; the file itself is set by `resume` in data/tr/sections/about.yaml
+[resume]
+other = "Özgeçmişimi İndir"
+
+# Button on post cards
+[read]
+other = "Devamını oku"
+
+# Between job title and company on the About section: "Yazılım Mühendisi - İnfina Yazılım A.Ş"
+[at]
+other = "-"
+
+# Navbar dropdown that holds the sections that do not fit
+[more]
+other = "Diğer"
+
+[posts]
+other = "Yazılar"
+
+[toc_heading]
+other = "İçindekiler"
+
+[contact_me]
+other = "Benimle İletişime Geçin:"
+
+# Strings the theme's Turkish file leaves in English
+[code_block_code]
+other = "Kod"
+
+[code_block_copy]
+other = "Kopyala"
+
+[code_block_copied]
+other = "Kopyalandı!"
+
+[code_block_copy_error]
+other = "Kopyalanamadı, tekrar deneyin."
+
+[code_block_show_all]
+other = "{{ .Count }} satırın tümünü göster"
+
+[code_block_show_less]
+other = "Daha az satır göster"
+
+[skill_details_view]
+other = "Ayrıntıları göster"
+
+[skill_details_close]
+other = "Ayrıntıları kapat"
+
+[skill_details_within]
+other = "{{ .Name }} altında"
+
+# Reading time ("1 dakika"). The leading space is deliberate: the theme's post page prints the
+# number and this word with no space between them; on cards the extra space collapses.
+[minute]
+other = " dakika"

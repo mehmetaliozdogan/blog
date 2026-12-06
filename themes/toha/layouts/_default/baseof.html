@@ -1,20 +1,28 @@
 <!DOCTYPE html>
-<html lang="{{ site.Language.Locale | default "en" }}">
+<html lang="{{ .Site.Language.Locale | default .Site.Language.Lang }}">
   <head>
-    {{- partial "gtm-head.html" . }}
     <title>{{ .Page.Title }}</title>
+    <meta name="description" content="{{ partial "helpers/get-description.html" . }}" />
     <!------ ADD COMMON HEADERS -------->
     {{- partial "header.html" . -}}
-    {{ partial "opengraph.html" . }}
-    {{- partial "structured-data.html" . }}
-
+    {{- partial "opengraph.html" . -}}
+    {{- partial "twitter_cards.html" . -}}
+    {{- partial "robots.html" . -}}
+    {{- partial "structured-data.html" . -}}
     <!------ ADD PAGE SPECIFIC HEADERS ------->
     {{ block "header" . }} {{ end }}
+
+    <!--================= add analytics if enabled =========================-->
+    {{- partial "analytics.html" . -}}
+    {{ with resources.Get "scripts/core/theme-scheme.js" }}
+    <script>
+     {{ .Content | safeJS }}
+    </script>
+    {{ end }}
   </head>
 
-  <body data-spy="scroll" data-target="#TableOfContents" data-offset="80">
-    {{- partial "gtm-body.html" . }}
-    <div class="container-fluid bg-dimmed wrapper">
+  <body class="type-{{ .Page.Type }} kind-{{ .Page.Kind }}" data-bs-spy="scroll" data-bs-target="#TableOfContents" data-bs-offset="80">
+    <div class="container-fluid bg-secondary wrapper">
       <!----- ADD NAVBAR --------------->
       {{ block "navbar" . }} {{ end }}
 
@@ -37,5 +45,9 @@
 
     <!------- ADD PAGE SPECIFIC SCRIPTS ------>
     {{ block "scripts" . }} {{ end }}
+
+    <!------ IF WANTED, ADD SUPPORT LINKS -------->
+    {{- partial "misc/support.html" . -}}
+
   </body>
 </html>

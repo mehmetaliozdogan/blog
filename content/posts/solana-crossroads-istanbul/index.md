@@ -1,7 +1,9 @@
 ---
 title: "Solana Crossroads İstanbul 2023"
 date: 2023-02-20T09:00:00+03:00
-description: "Komünite ve yazılımcılar için düzenlenen Solana Crossroads İstanbul 2023 konferansından notlarım: ekosistem, atölye çalışmaları ve blockchain teknolojisinin gelişimi."
+description: &summary "Komünite ve yazılımcılar için düzenlenen Solana Crossroads İstanbul 2023 konferansından notlarım: ekosistem, atölye çalışmaları ve blockchain teknolojisinin gelişimi."
+# card text on the home page and the post list (same as the description)
+summary: *summary
 menu:
   sidebar:
     name: Solana Crossroads İstanbul

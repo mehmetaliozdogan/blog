@@ -1,0 +1,176 @@
+# More documentation here: https://github.com/nicksnyder/go-i18n
+[home]
+other = "Home"
+
+[posts]
+other = "게시글"
+
+[toc_heading]
+other = "목차"
+
+[tags]
+other = "태그"
+
+[categories]
+other = "카테고리"
+
+[at]
+other = "at"
+
+[resume]
+other = "이력서"
+
+[navigation]
+other = "바로가기"
+
+[contact_me]
+other = "Contact me:"
+
+[email]
+other = "Email"
+
+[phone]
+other = "Phone"
+
+[newsletter_text]
+other = "이메일 알림으로 최신 상태를 유지해보세요"
+
+[newsletter_input_placeholder]
+other = "이메일을 입력하세요"
+
+[newsletter_warning]
+other = "이메일 주소를 입력하면이 웹 사이트의 뉴스 레터 수신에 동의하는 것입니다."
+
+[submit]
+other = "제출"
+
+[hugoAttributionText]
+other = "Powered by"
+
+[prev]
+other = "이전"
+
+[next]
+other = "다음"
+
+# [share_on]
+# other = "Share on"
+
+[improve_this_page]
+other = "이 페이지를 개선"
+
+[out_of]
+other = "out of"
+
+[publications]
+other = "Publications"
+
+[taken_courses]
+other = "이수 과목"
+
+[course_name]
+other = "과목명"
+
+[total_credit]
+other = "총 수익"
+
+[obtained_credit]
+other = "획득한 수익"
+
+[extracurricular_activities]
+other = "기타 활동"
+
+[show_more]
+other = "더보기"
+
+[show_less]
+other = "간단히보기"
+
+# [responsibilities]
+# other = "Responsibilities:"
+
+# [present]
+# other = "Present"
+
+# [comments_javascript]
+# other = "Please enable JavaScript to view the"
+
+# [comments_by]
+# other = "comments powered by"
+
+# [read]
+# other = "Read"
+
+# [project_star]
+# other = "Star"
+
+# [project_details]
+# other = "Details"
+
+[publication_doi]
+other = "DOI"
+
+[publication_arxiv]
+other = "arXiv"
+
+# [err_404]
+# other = "The page you are looking for is not there yet."
+
+[more]
+other = "더"
+
+[view_certificate]
+other = "인증서보기"
+
+[notes]
+other = "메모"
+
+[disclaimer_text]
+other = "책임 고지"
+
+[search]
+other = "찾다"
+
+[load_more_posts]
+other = "게시물 더 불러오기"
+
+[loading_posts]
+other = "게시물을 불러오는 중…"
+
+[posts_loaded]
+other = "게시물을 더 불러왔습니다."
+
+[all_posts_loaded]
+other = "모든 게시물을 불러왔습니다."
+
+[posts_load_error]
+other = "게시물을 더 불러올 수 없습니다. 다시 시도하거나 아래 페이지 링크를 이용하세요."
+
+# Code panel labels fall back to English until translated.
+[code_block_code]
+other = "Code"
+
+[code_block_copy]
+other = "Copy"
+
+[code_block_copied]
+other = "Copied!"
+
+[code_block_copy_error]
+other = "Copy failed. Try again."
+
+[code_block_show_all]
+one = "Show all {{ .Count }} line"
+other = "Show all {{ .Count }} lines"
+
+[code_block_show_less]
+other = "Show fewer lines"
+
+[skill_details_view]
+other = "View details"
+
+[skill_details_close]
+other = "Close skill details"
+
+[skill_details_within]
+other = "Within {{ .Name }}"

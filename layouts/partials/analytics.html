@@ -1,0 +1,4 @@
+{{- /* Site override of toha v4.17.0 layouts/partials/analytics.html.
+       The site uses Google Tag Manager (params.googleTagManager in config.yaml), which loads
+       GA4 and any other tags; the theme supports GA4 directly but not GTM. */ -}}
+{{- partial "gtm-head.html" . -}}

@@ -4,18 +4,19 @@ baseURL: https://www.mehmetaliozdogan.com/
 enableRobotsTXT: true
 
 locale: tr-TR
-title: "Mehmet Ali"
+# Browser-tab title of the home page (and RSS title). The navbar shows the shorter
+# navBarTitle from data/tr/site.yaml.
+title: "Mehmet Ali Özdoğan | Yazılım Mühendisi"
+# toha v4, vendored in themes/toha. Its npm packages are listed in package.json.
 theme: "toha"
 
-# Manage languages
-# For any more details, you can check the official documentation: https://gohugo.io/content-management/multilingual/
+# One language: Turkish. Data lives in data/tr/, the theme's Turkish UI strings come from
+# themes/toha/i18n/tr.toml, and i18n/tr.toml overrides some of them.
+defaultContentLanguage: tr
 languages:
-  en:
-    label: English
+  tr:
+    label: Türkçe
     weight: 1
-
-# Force a locale to be use, really useful to develop the application ! Should be commented in production, the "weight" should rocks.
-# DefaultContentLanguage: bn
 
 # Allow raw html in markdown file
 markup:
@@ -68,26 +69,26 @@ params:
   # gitRepo/gitBranch removed: they pointed at the theme author's repo and showed a broken
   # "Bu sayfayı Geliştir" button on every post
 
-  # Configure various features of this theme
+  # Sections shown directly in the top navbar (Anasayfa ... Projeler); the rest go under "Diğer"
+  topNavbar:
+    maxVisibleSections: 6
+
+  # Configure various features of this theme (toha v4 options)
   features:
     # Enable and configure portfolio
     portfolio:
       enable: true
-    # Enable and configure blog posts
+    # Posts are reached from the home page's "Son Yazılar" section; no "Yazılar" navbar link
     blog:
       enable: false
     # Enable & configure "Notes" features
     notes:
       enable: false
-
-
-  # specify whether you want to show Table of Contents in reading page
-  enableTOC: true
-
-  # If you want to use different country flag for a language, specify them here.
-  # flagOverwrites:
-  # - languageCode: en
-  #   countryCode: us
+    # Table of Contents on post pages
+    toc:
+      enable: true
+    # Analytics: Google Tag Manager is added by layouts/partials/analytics.html (the theme
+    # itself has no GTM option), so the theme's own analytics stays off.
 
   # Provide footer configuration.
   footer:
@@ -105,13 +106,10 @@ params:
     credentials:
       enable: true
 
-    # Show/hide newsletter section in the footer. Default is "true".
-    # Currently, it supports "mailchimp".
+    # No newsletter form (the old setting pointed at the theme author's demo list)
     newsletter:
-      enable: true
-      provider: mailchimp
-      mailchimpURL: https://github.us1.list-manage.com/subscribe/post?u=19de52a4603135aae97163fd8&amp;id=094a24c76e
+      enable: false
 
-    # Show/hide disclaimer notice in the footer. Default is "false".
+    # No theme license notice in the footer
     disclaimer:
-      enable: true
+      enable: false
