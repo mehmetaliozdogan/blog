@@ -3,6 +3,22 @@ baseURL: https://www.mehmetaliozdogan.com/
 # Generate /robots.txt from layouts/robots.txt (includes the sitemap URL)
 enableRobotsTXT: true
 
+# No tag or category pages: no post uses them, so /tags/ and /categories/ were empty pages
+# that Google crawled (and indexed) as thin content. Without them those URLs return 404.
+disableKinds:
+- taxonomy
+- term
+
+# Last-modified date of each page (sitemap <lastmod>, BlogPosting dateModified) from its
+# file's latest git commit, so search engines see when content really changed. A `lastmod`
+# in front matter still wins. Netlify builds from a full clone, so the git dates are there.
+enableGitInfo: true
+frontmatter:
+  lastmod:
+  - lastmod
+  - :git
+  - date
+
 locale: tr-TR
 # Browser-tab title of the home page (and RSS title). The navbar shows the shorter
 # navBarTitle from data/tr/site.yaml.
